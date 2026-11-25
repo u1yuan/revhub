@@ -4,7 +4,9 @@ import type { Answer, Mode, Question, QuestionBank } from "./types.ts";
 import { gradeAnswer, isAnswerValid } from "./grade.ts";
 
 export interface Attempt {
-  v: 2 | 3;
+  v: 2 | 3 | 4;
+  choiceOrders?: Record<string, string[]>;
+  retry?: boolean;
   bankId: string;
   mode: Mode;
   /** Version 3 retries contain only these scored questions, in source order. */
@@ -35,10 +37,20 @@ export function timerMs(bank: QuestionBank, mode: Mode): number | null {
   return mode === "exam" && bank.examTimerMinutes ? bank.examTimerMinutes * 60_000 : null;
 }
 
+function shuffled<T>(items: T[]): T[] {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j]!, result[i]!];
+  }
+  return result;
+}
+
 export function newAttempt(bank: QuestionBank, mode: Mode, now: number = Date.now()): Attempt {
   const ms = timerMs(bank, mode);
   return {
-    v: 2,
+    v: bank.shuffleQuestions || bank.shuffleChoices ? 4 : 2,
+    ...(bank.shuffleQuestions || bank.shuffleChoices ? { questionIds: bank.shuffleQuestions ? shuffled(bank.questions.map(q => q.id)) : bank.questions.map(q => q.id), choiceOrders: Object.fromEntries(bank.questions.filter(q => "choices" in q).map(q => [q.id, bank.shuffleChoices ? shuffled((q as import("./types.ts").ChoiceQuestion).choices.map(c => c.id)) : (q as import("./types.ts").ChoiceQuestion).choices.map(c => c.id)])) } : {}),
     bankId: bank.id,
     mode,
     index: 0,
@@ -54,6 +66,15 @@ export function newAttempt(bank: QuestionBank, mode: Mode, now: number = Date.no
 /** The playable questions for this attempt, retaining their original numbers. */
 export function attemptQuestions(bank: QuestionBank, attempt: Attempt): Question[] {
   if (attempt.v === 2) return bank.questions;
+  if (attempt.v === 4) {
+    const byId = new Map(bank.questions.map(q => [q.id, q]));
+    return (attempt.questionIds ?? []).map(id => {
+      const q = byId.get(id)!;
+      if (!q || !("choices" in q)) return q;
+      const choices = new Map(q.choices.map(c => [c.id, c]));
+      return { ...q, choices: (attempt.choiceOrders?.[id] ?? q.choices.map(c => c.id)).map(id => choices.get(id)!) };
+    });
+  }
   const ids = new Set(attempt.questionIds);
   return bank.questions.filter((q) => ids.has(q.id));
 }
@@ -65,7 +86,9 @@ export function newIncorrectAttempt(bank: QuestionBank, previous: Attempt, now: 
     .filter((q) => !q.unscored && !gradeAnswer(q, previous.answers[q.id]))
     .map((q) => q.id);
   if (questionIds.length === 0) return null;
-  return { ...newAttempt(bank, "prep", now), v: 3, questionIds };
+  const next = newAttempt(bank, "prep", now);
+  if (next.v === 4) return { ...next, retry: true, questionIds: next.questionIds!.filter(id => questionIds.includes(id)) };
+  return { ...next, v: 3, questionIds };
 }
 
 export function isLocked(attempt: Attempt, questionId: string): boolean {
@@ -151,7 +174,7 @@ export function loadAttempt(bank: QuestionBank): Attempt | null {
 export function validateAttempt(bank: QuestionBank, value: unknown): Attempt | null {
   if (!value || typeof value !== "object") return null;
   const a = value as Partial<Attempt>;
-  if ((a.v !== 2 && a.v !== 3) || a.bankId !== bank.id) return null;
+  if ((a.v !== 2 && a.v !== 3 && a.v !== 4) || a.bankId !== bank.id) return null;
   if (a.mode !== "prep" && a.mode !== "exam") return null;
   if (a.v === 2 && a.questionIds !== undefined) return null;
   if (a.v === 3) {
@@ -159,6 +182,19 @@ export function validateAttempt(bank: QuestionBank, value: unknown): Attempt | n
     const selected = new Set(a.questionIds);
     const canonical = bank.questions.filter((q) => selected.has(q.id) && !q.unscored).map((q) => q.id);
     if (canonical.length !== a.questionIds.length || canonical.some((id, i) => id !== a.questionIds![i])) return null;
+  }
+  if (a.v === 4) {
+    if (!Array.isArray(a.questionIds) || !a.questionIds.length || new Set(a.questionIds).size !== a.questionIds.length) return null;
+    const all = new Map(bank.questions.map(q => [q.id, q]));
+    if (a.questionIds.some(id => !all.has(id))) return null;
+    if (a.retry !== undefined && a.retry !== true) return null;
+    if (a.retry && (a.mode !== "prep" || a.questionIds.some(id => all.get(id)?.unscored))) return null;
+    if (!a.retry && a.questionIds.length !== bank.questions.length) return null;
+    if (!a.choiceOrders || typeof a.choiceOrders !== "object" || Array.isArray(a.choiceOrders)) return null;
+    for (const q of bank.questions) if ("choices" in q) {
+      const order = a.choiceOrders[q.id];
+      if (!Array.isArray(order) || order.length !== q.choices.length || new Set(order).size !== order.length || order.some(id => !q.choices.some(c => c.id === id))) return null;
+    }
   }
   const questions = attemptQuestions(bank, a as Attempt);
   const n = questions.length;
@@ -194,7 +230,8 @@ export function validateAttempt(bank: QuestionBank, value: unknown): Attempt | n
     v: a.v,
     bankId: bank.id,
     mode: a.mode,
-    ...(a.v === 3 ? { questionIds: a.questionIds } : {}),
+    ...(a.v === 3 || a.v === 4 ? { questionIds: a.questionIds } : {}),
+    ...(a.v === 4 ? { choiceOrders: a.choiceOrders, ...(a.retry ? { retry: true } : {}) } : {}),
     index: a.index,
     answers,
     finished,
@@ -211,9 +248,9 @@ export function peekStatus(bankId: string, now: number = Date.now()): { mode: Mo
     const raw = sessionStorage.getItem(storageKey(bankId));
     if (!raw) return null;
     const a = JSON.parse(raw) as Partial<Attempt>;
-    if ((a.v !== 2 && a.v !== 3) || a.bankId !== bankId || (a.mode !== "prep" && a.mode !== "exam") || typeof a.index !== "number") return null;
+    if ((a.v !== 2 && a.v !== 3 && a.v !== 4) || a.bankId !== bankId || (a.mode !== "prep" && a.mode !== "exam") || typeof a.index !== "number") return null;
     const expired = typeof a.endsAt === "number" && now >= a.endsAt;
-    return { mode: a.mode, index: a.index, finished: a.finished === true || expired, ...(a.v === 3 && Array.isArray(a.questionIds) ? { questionCount: a.questionIds.length } : {}) };
+    return { mode: a.mode, index: a.index, finished: a.finished === true || expired, ...((a.v === 3 || (a.v === 4 && a.retry)) && Array.isArray(a.questionIds) ? { questionCount: a.questionIds.length } : {}) };
   } catch {
     return null;
   }

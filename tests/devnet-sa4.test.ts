@@ -85,8 +85,8 @@ test("SA4 scoring excludes unscored questions; timers and independent attempts r
   assert.equal(validateAttempt(b, newAttempt(a, "exam")), null);
 });
 
-test("catalog contains six DevNet assessments and ten assessments overall", () => {
+test("catalog contains six DevNet assessments and fourteen assessments overall", () => {
   const data = loadData();
   assert.equal(data.catalog.courses.find((c) => c.id === "devnet")!.assessments.length, 6);
-  assert.equal(data.catalog.courses.reduce((n, c) => n + c.assessments.length, 0), 10);
+  assert.equal(data.catalog.courses.reduce((n, c) => n + c.assessments.length, 0), 14);
 });

@@ -378,6 +378,7 @@ function Feedback({ question, answer, correct }: { question: Question; answer: A
             <dd className="feedback__explain">{question.explanation}</dd>
           </div>
         )}
+        {question.sources?.length ? <div><dt>Sources</dt><dd>{question.sources.join("; ")}</dd></div> : null}
       </dl>
     </div>
   );

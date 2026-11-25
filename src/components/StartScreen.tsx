@@ -36,7 +36,7 @@ export default function StartScreen({ bank, onStart }: { bank: QuestionBank; onS
           </div>
           <div>
             <dt>order</dt>
-            <dd>fixed</dd>
+            <dd>{bank.shuffleQuestions ? "shuffled" : "fixed"}</dd>
           </div>
           <div>
             <dt>exam timer</dt>
@@ -47,7 +47,7 @@ export default function StartScreen({ bank, onStart }: { bank: QuestionBank; onS
         <section className="panel rules" aria-labelledby="rules-head">
           <h2 id="rules-head" className="panel__head">Before you begin</h2>
           <ul>
-            <li>One question at a time, in a fixed order.</li>
+            <li>One question at a time; {bank.shuffleQuestions ? "question order is shuffled for each attempt" : "questions follow a fixed order"}{bank.shuffleChoices ? ", and answer choices are shuffled" : ""}.</li>
             <li>Submit locks your answer. Next is the only way forward: no going back, no skipping.</li>
             <li>Every question needs an answer before you can submit.</li>
             <li>Refreshing restores submitted answers; unsubmitted input is not saved. Closing the tab ends the attempt.</li>

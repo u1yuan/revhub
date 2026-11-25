@@ -92,6 +92,7 @@ export default function Results({ bank, attempt, onRestart, onRetryIncorrect }: 
                       )}
                     </dl>}
                     {q.explanation && <p className="review__explain">{q.explanation}</p>}
+                    {q.sources?.length ? <p className="review__explain">Source: {q.sources.join("; ")}</p> : null}
                   </div>
                 </li>
               );

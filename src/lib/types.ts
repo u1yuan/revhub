@@ -21,6 +21,8 @@ interface BaseQuestion {
   prompt: string;
   instruction: string;
   explanation?: string;
+  sources?: string[];
+  difficulty?: "easy" | "medium" | "hard";
   exhibits?: Exhibit[];
   /** Monospace block shown under the prompt (one entry per line). */
   code?: string[];
@@ -69,6 +71,8 @@ export interface QuestionBank {
   questionCount: number;
   /** Exam-mode countdown in minutes; null = untimed. Prep mode is always untimed. */
   examTimerMinutes: number | null;
+  shuffleQuestions?: boolean;
+  shuffleChoices?: boolean;
   questions: Question[];
 }
 
@@ -91,6 +95,8 @@ export interface CatalogAssessment {
   topic: string | null;
   questionCount: number;
   examTimerMinutes: number | null;
+  shuffleQuestions?: boolean;
+  shuffleChoices?: boolean;
 }
 
 export interface CatalogStudyGuide {

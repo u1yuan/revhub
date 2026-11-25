@@ -120,6 +120,83 @@
           "examTimerMinutes": 60
         }
       ]
+    },
+    {
+      "id": "mobprog",
+      "code": "MOBPROG",
+      "title": "Mobile Programming",
+      "studyGuides": [
+        {
+          "id": "sa1-study-guide",
+          "title": "SA1 Study Guide",
+          "description": "Interactive lessons, examples, and recall checks for Modules 1–4.",
+          "artifactPath": "/study-guides/mobprog/sa1-study-guide.html"
+        },
+        {
+          "id": "sa2-study-guide",
+          "title": "SA2 Study Guide",
+          "description": "Interactive lessons, examples, and recall checks for Modules 5–7.",
+          "artifactPath": "/study-guides/mobprog/sa2-study-guide.html"
+        },
+        {
+          "id": "sa3-study-guide",
+          "title": "SA3 Study Guide",
+          "description": "Interactive lessons, examples, and recall checks for Modules 8–10.",
+          "artifactPath": "/study-guides/mobprog/sa3-study-guide.html"
+        },
+        {
+          "id": "final-study-guide",
+          "title": "Final Study Guide",
+          "description": "Interactive lessons, examples, and recall checks for Modules 1–10.",
+          "artifactPath": "/study-guides/mobprog/final-study-guide.html"
+        }
+      ],
+      "assessments": [
+        {
+          "id": "sa1-mock-exam",
+          "bankId": "mobprog-sa1-mock-exam",
+          "title": "SA1 Mock Exam",
+          "examLabel": null,
+          "topic": "Modules 1–4",
+          "questionCount": 50,
+          "examTimerMinutes": 60,
+          "shuffleQuestions": true,
+          "shuffleChoices": true
+        },
+        {
+          "id": "sa2-mock-exam",
+          "bankId": "mobprog-sa2-mock-exam",
+          "title": "SA2 Mock Exam",
+          "examLabel": null,
+          "topic": "Modules 5–7",
+          "questionCount": 50,
+          "examTimerMinutes": 60,
+          "shuffleQuestions": true,
+          "shuffleChoices": true
+        },
+        {
+          "id": "sa3-mock-exam",
+          "bankId": "mobprog-sa3-mock-exam",
+          "title": "SA3 Mock Exam",
+          "examLabel": null,
+          "topic": "Modules 8–10",
+          "questionCount": 50,
+          "examTimerMinutes": 60,
+          "shuffleQuestions": true,
+          "shuffleChoices": true
+        },
+        {
+          "id": "final-mock-exam",
+          "bankId": "mobprog-final-mock-exam",
+          "title": "Final Mock Exam",
+          "examLabel": null,
+          "topic": "Modules 1–10",
+          "questionCount": 100,
+          "examTimerMinutes": 120,
+          "shuffleQuestions": true,
+          "shuffleChoices": true
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,2771 @@
+{
+  "id": "mobprog-final-mock-exam",
+  "title": "Final Mock Exam",
+  "settings": {
+    "durationMinutes": 120,
+    "shuffleQuestions": true,
+    "shuffleChoices": true
+  },
+  "questions": [
+    {
+      "id": "final-m1-01",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "A student diagrams Android as a mobile OS built on an existing kernel. Which kernel belongs at the base?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Linux"
+        },
+        {
+          "id": "b",
+          "text": "Windows NT"
+        },
+        {
+          "id": "c",
+          "text": "Darwin"
+        },
+        {
+          "id": "d",
+          "text": "MS-DOS"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The introductory slide identifies Android as Linux-based.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m1-02",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "A timeline places Google’s acquisition of Android Inc. in which year?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2005"
+        },
+        {
+          "id": "b",
+          "text": "1995"
+        },
+        {
+          "id": "c",
+          "text": "2010"
+        },
+        {
+          "id": "d",
+          "text": "2020"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide says Google purchased Android Inc. in 2005.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m1-03",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "A museum labels an HTC Dream as the first commercial Android device. Which release family accompanies it?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Android 1.0/1.1"
+        },
+        {
+          "id": "b",
+          "text": "Android 5.0/5.1"
+        },
+        {
+          "id": "c",
+          "text": "Android 8.0"
+        },
+        {
+          "id": "d",
+          "text": "Android 12"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide places the first commercial release on HTC Dream.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m1-04",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which early release is associated with support for larger screens in the course history?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Android 1.6 Donut"
+        },
+        {
+          "id": "b",
+          "text": "Android 1.5 Cupcake"
+        },
+        {
+          "id": "c",
+          "text": "Android 2.2 Froyo"
+        },
+        {
+          "id": "d",
+          "text": "Android 9 Pie"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Donut slide lists support for larger screen sizes.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m1-05",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which release’s slide mentions Face Lock and Wi-Fi Direct?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Android 4.0 Ice Cream Sandwich"
+        },
+        {
+          "id": "b",
+          "text": "Android 1.0"
+        },
+        {
+          "id": "c",
+          "text": "Android 2.0 Eclair"
+        },
+        {
+          "id": "d",
+          "text": "Android 5.0 Lollipop"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Ice Cream Sandwich slide lists Face Lock and Wi-Fi Direct.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 15"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m1-06",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which release’s slide lists picture-in-picture and adaptive icons?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Android 8.0 Oreo"
+        },
+        {
+          "id": "b",
+          "text": "Android 1.6 Donut"
+        },
+        {
+          "id": "c",
+          "text": "Android 3.0 Honeycomb"
+        },
+        {
+          "id": "d",
+          "text": "Android 4.4 KitKat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Oreo slide lists picture-in-picture and adaptive icons.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 21"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m1-07",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "A layer diagram needs the operating-system foundation below framework and applications. Which layer fits?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Linux kernel"
+        },
+        {
+          "id": "b",
+          "text": "Activity layout"
+        },
+        {
+          "id": "c",
+          "text": "Notification drawer"
+        },
+        {
+          "id": "d",
+          "text": "Android Studio editor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The architecture slide places Linux kernel at the base of the Android stack.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 33"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m1-08",
+      "module": 1,
+      "type": "true_false",
+      "prompt": "The course associates Material Design with the Lollipop generation.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Lollipop slide lists new Material Design.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 18"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m1-09",
+      "module": 1,
+      "type": "true_false",
+      "prompt": "The module says Google acquired Android Inc. in 2015.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The module dates the acquisition to 2005.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 3"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m1-10",
+      "module": 1,
+      "type": "true_false",
+      "prompt": "The architecture slide lists application framework, runtime, platform libraries, and kernel among the stack layers.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Those layers are listed on the architecture overview.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 33"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m2-01",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "A learner wants to run an app or open Android tools using the IDE’s main action controls. Which area should they use?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Toolbar"
+        },
+        {
+          "id": "b",
+          "text": "Status bar"
+        },
+        {
+          "id": "c",
+          "text": "Layout root"
+        },
+        {
+          "id": "d",
+          "text": "SQLite cursor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The toolbar supports running the app and launching Android tools.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 11"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m2-02",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "Which area helps open project files using a compact representation of project structure?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Navigation bar"
+        },
+        {
+          "id": "b",
+          "text": "Notification drawer"
+        },
+        {
+          "id": "c",
+          "text": "Toast"
+        },
+        {
+          "id": "d",
+          "text": "Device screen"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The navigation bar offers a compact project-navigation view.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 11"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m2-03",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "Which part of the IDE surrounds its window with buttons for opening and closing tool windows?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Tool window bar"
+        },
+        {
+          "id": "b",
+          "text": "Editor window"
+        },
+        {
+          "id": "c",
+          "text": "Activity manifest"
+        },
+        {
+          "id": "d",
+          "text": "Notification channel"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The tool window bar has controls for expanding and collapsing tool windows.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m2-04",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "A student needs project management and version-control panels. What IDE feature provides task-specific panels?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Tool windows"
+        },
+        {
+          "id": "b",
+          "text": "JSON arrays"
+        },
+        {
+          "id": "c",
+          "text": "Activity extras"
+        },
+        {
+          "id": "d",
+          "text": "Drawable resources"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Tool windows provide task-specific functions including project management and version control.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m2-05",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "In the course’s new-project example, which template is selected?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Empty Activity"
+        },
+        {
+          "id": "b",
+          "text": "SQLite Table"
+        },
+        {
+          "id": "c",
+          "text": "Blank Notification"
+        },
+        {
+          "id": "d",
+          "text": "Broadcast Channel"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The example selects the Empty Activity template.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m2-06",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "In the course’s example project wizard, which property identifies the app’s package?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Package name"
+        },
+        {
+          "id": "b",
+          "text": "Notification importance"
+        },
+        {
+          "id": "c",
+          "text": "SQL projection"
+        },
+        {
+          "id": "d",
+          "text": "Toast duration"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The configuration window includes a package name such as com.example.myfirstapp.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 6"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m2-07",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "A learner creates an emulator. Which two characteristics does the course ask them to choose?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Device type and Android SDK version"
+        },
+        {
+          "id": "b",
+          "text": "JSON key and value"
+        },
+        {
+          "id": "c",
+          "text": "SQLite table and row"
+        },
+        {
+          "id": "d",
+          "text": "Intent action and URI"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Device Manager workflow selects a device profile and Android SDK version.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 14"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m2-08",
+      "module": 2,
+      "type": "true_false",
+      "prompt": "The IDE editor can change its presentation depending on the file type.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module says the editor changes with the current file type, such as displaying the layout editor.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 11"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m2-09",
+      "module": 2,
+      "type": "true_false",
+      "prompt": "The device-running slide requires enabling USB debugging for its physical-phone workflow.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide says to enable USB debugging through developer options.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 13"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m2-10",
+      "module": 2,
+      "type": "true_false",
+      "prompt": "The course limits running an app to physical devices and never mentions emulators.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The course lists both physical devices and emulators.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m3-01",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "A Kotlin program needs a function declaration. Which keyword begins it?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "fun"
+        },
+        {
+          "id": "b",
+          "text": "var"
+        },
+        {
+          "id": "c",
+          "text": "when"
+        },
+        {
+          "id": "d",
+          "text": "import"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kotlin uses fun to declare a function.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 6"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m3-02",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "A count must be assigned a new value later. Which declaration keyword is appropriate?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "var"
+        },
+        {
+          "id": "b",
+          "text": "val"
+        },
+        {
+          "id": "c",
+          "text": "fun"
+        },
+        {
+          "id": "d",
+          "text": "class"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module identifies var as a reassignable variable reference.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 8"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m3-03",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "A developer writes val title = \"Hello\" without an explicit type. Which feature determines the type?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Type inference"
+        },
+        {
+          "id": "b",
+          "text": "Broadcast resolution"
+        },
+        {
+          "id": "c",
+          "text": "SQLite projection"
+        },
+        {
+          "id": "d",
+          "text": "Resource inflation"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Type inference allows a declaration without an explicit type annotation.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m3-04",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "A Kotlin developer wants a comment that spans several lines. Which delimiters are shown?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "/* and */"
+        },
+        {
+          "id": "b",
+          "text": "// and //"
+        },
+        {
+          "id": "c",
+          "text": "< and >"
+        },
+        {
+          "id": "d",
+          "text": "[ and ]"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slides show /* ... */ for a multi-line comment.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 7"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m3-05",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which Kotlin loop does the module illustrate with a range?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "for"
+        },
+        {
+          "id": "b",
+          "text": "catch"
+        },
+        {
+          "id": "c",
+          "text": "class"
+        },
+        {
+          "id": "d",
+          "text": "throw"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The loop slide illustrates for loops with arrays and ranges.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 13"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m3-06",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which feature in the Kotlin–Java comparison helps with nullable references?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Null safety"
+        },
+        {
+          "id": "b",
+          "text": "Notification channels"
+        },
+        {
+          "id": "c",
+          "text": "Content providers"
+        },
+        {
+          "id": "d",
+          "text": "Layout inflation"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The comparison table lists null safety for Kotlin.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 21"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m3-07",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "In the course conversion walkthrough, what operation converts an entire open Java source file?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Convert Java File to Kotlin File"
+        },
+        {
+          "id": "b",
+          "text": "Create Notification Channel"
+        },
+        {
+          "id": "c",
+          "text": "Build SQL Projection"
+        },
+        {
+          "id": "d",
+          "text": "Inspect Cursor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The described IDE operation converts the complete Java file into Kotlin.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 29"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m3-08",
+      "module": 3,
+      "type": "true_false",
+      "prompt": "Kotlin permits the use of a when expression for branching.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The fundamentals slides introduce the when expression.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 12"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m3-09",
+      "module": 3,
+      "type": "true_false",
+      "prompt": "The module lists web and server-side development among Kotlin uses.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kotlin uses on the slide include web and server-side applications.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m3-10",
+      "module": 3,
+      "type": "true_false",
+      "prompt": "Kotlin statements must end in a semicolon to compile.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The fundamentals slide says statements do not have to end with semicolons.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m4-01",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "An email app needs a screen for composing a message. Which component represents that screen?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Activity"
+        },
+        {
+          "id": "b",
+          "text": "Service"
+        },
+        {
+          "id": "c",
+          "text": "Broadcast receiver"
+        },
+        {
+          "id": "d",
+          "text": "Content provider"
+        }
+      ],
+      "answer": "a",
+      "explanation": "An activity represents a screen with a user interface.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m4-02",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "An app plays music while the user uses another app. Which component is the module’s background-work example?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Service"
+        },
+        {
+          "id": "b",
+          "text": "TextView"
+        },
+        {
+          "id": "c",
+          "text": "Resource ID"
+        },
+        {
+          "id": "d",
+          "text": "Layout"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module gives background music as an example of a service.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 7"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m4-03",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which component can respond to a system or application broadcast?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Broadcast receiver"
+        },
+        {
+          "id": "b",
+          "text": "Activity layout"
+        },
+        {
+          "id": "c",
+          "text": "JSON array"
+        },
+        {
+          "id": "d",
+          "text": "Color resource"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Broadcast receivers respond to broadcast messages.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m4-04",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "One app requests data made available by another. Which component supplies it?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Content provider"
+        },
+        {
+          "id": "b",
+          "text": "Notification channel"
+        },
+        {
+          "id": "c",
+          "text": "LinearLayout"
+        },
+        {
+          "id": "d",
+          "text": "Toast"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A content provider supplies application data on request.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 9"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m4-05",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Where should a layout named activity_details.xml reside?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "res/layout/"
+        },
+        {
+          "id": "b",
+          "text": "res/font/"
+        },
+        {
+          "id": "c",
+          "text": "res/menu/"
+        },
+        {
+          "id": "d",
+          "text": "res/raw/"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Layout XML files belong in res/layout/.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 14"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m4-06",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "A developer defines a string and a color as XML values. Which resource folder fits?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "res/values/"
+        },
+        {
+          "id": "b",
+          "text": "res/drawable/"
+        },
+        {
+          "id": "c",
+          "text": "res/font/"
+        },
+        {
+          "id": "d",
+          "text": "res/layout/"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The values directory holds simple resource values such as strings and colors.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 16"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m4-07",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which access mechanism is named for files stored in assets/ rather than res/raw/?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AssetManager"
+        },
+        {
+          "id": "b",
+          "text": "R.raw for every asset"
+        },
+        {
+          "id": "c",
+          "text": "NotificationManager"
+        },
+        {
+          "id": "d",
+          "text": "SQLite Cursor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module explains that assets are not assigned resource IDs and are read using AssetManager.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 15"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m4-08",
+      "module": 4,
+      "type": "true_false",
+      "prompt": "A fragment represents a portion of the user interface within an activity.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The additional-components table describes a fragment as a portion of an activity UI.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 10"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m4-09",
+      "module": 4,
+      "type": "true_false",
+      "prompt": "Android resource files must all be embedded directly in source code rather than kept in res/.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The module describes resources as separate files in res/ subdirectories.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m4-10",
+      "module": 4,
+      "type": "true_false",
+      "prompt": "The generated R class provides IDs for resources in res/.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes generated resource IDs through the R class.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 18"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m5-01",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "An application moves from a list screen to a detail screen. The screens are commonly represented by which components?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Activities"
+        },
+        {
+          "id": "b",
+          "text": "SQL projections"
+        },
+        {
+          "id": "c",
+          "text": "Notification channels"
+        },
+        {
+          "id": "d",
+          "text": "JSON arrays"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes activities as application UI screens.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m5-02",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "An activity is created for the first time. Which callback initializes its lifecycle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onCreate()"
+        },
+        {
+          "id": "b",
+          "text": "onStop()"
+        },
+        {
+          "id": "c",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "d",
+          "text": "onRestart()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide identifies onCreate() as the initial creation callback.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m5-03",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "Which lifecycle callback does the module associate with becoming visible?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onStart()"
+        },
+        {
+          "id": "b",
+          "text": "onStop()"
+        },
+        {
+          "id": "c",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "d",
+          "text": "onPause()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module associates onStart() with becoming visible.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m5-04",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "An activity is no longer visible. Which callback corresponds to this state in the slide?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onStop()"
+        },
+        {
+          "id": "b",
+          "text": "onStart()"
+        },
+        {
+          "id": "c",
+          "text": "onResume()"
+        },
+        {
+          "id": "d",
+          "text": "onCreate()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes onStop() when the activity is no longer visible.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m5-05",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "A stopped activity is about to start again. Which callback is associated with this transition?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onRestart()"
+        },
+        {
+          "id": "b",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "c",
+          "text": "onPause()"
+        },
+        {
+          "id": "d",
+          "text": "onCreate()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module says onRestart() is called when an activity restarts after being stopped.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m5-06",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "How does the course say an activity is declared in the app manifest?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "An activity element inside application"
+        },
+        {
+          "id": "b",
+          "text": "A string element inside resources"
+        },
+        {
+          "id": "c",
+          "text": "A TableRow inside layout"
+        },
+        {
+          "id": "d",
+          "text": "An object inside a JSON array"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide places an activity element inside the application element.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 10"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m5-07",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "Which pair corresponds to the example activity code and interface layout?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "MainActivity.kt and activity_main.xml"
+        },
+        {
+          "id": "b",
+          "text": "strings.xml and SQLiteOpenHelper"
+        },
+        {
+          "id": "c",
+          "text": "Toast.java and cursor.xml"
+        },
+        {
+          "id": "d",
+          "text": "Intent.json and schema.kt"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The example names MainActivity.kt for code and activity_main.xml for layout.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 15"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m5-08",
+      "module": 5,
+      "type": "true_false",
+      "prompt": "The module describes an Android application as having only one possible activity.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "It states that an app may contain one or more activities.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m5-09",
+      "module": 5,
+      "type": "true_false",
+      "prompt": "onResume() is associated with the start of interaction in the module’s overview.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The lifecycle slide associates onResume() with the user starting to interact.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m5-10",
+      "module": 5,
+      "type": "true_false",
+      "prompt": "The lifecycle slide describes onDestroy() as called before destruction.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module associates onDestroy() with the activity being destroyed.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m6-01",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A screen’s hierarchy needs an invisible container for other UI objects. What is it?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ViewGroup"
+        },
+        {
+          "id": "b",
+          "text": "Toast"
+        },
+        {
+          "id": "c",
+          "text": "Intent"
+        },
+        {
+          "id": "d",
+          "text": "Cursor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A ViewGroup defines layout structure for Views and other ViewGroups.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m6-02",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A layout XML document contains several sibling widgets. What must contain them?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "One root View or ViewGroup"
+        },
+        {
+          "id": "b",
+          "text": "A second XML declaration"
+        },
+        {
+          "id": "c",
+          "text": "A notification channel"
+        },
+        {
+          "id": "d",
+          "text": "A SQL schema"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Each layout XML file has exactly one root View or ViewGroup.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m6-03",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A widget needs a newly declared ID named save. Which value belongs in android:id?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "@+id/save"
+        },
+        {
+          "id": "b",
+          "text": "@string/save"
+        },
+        {
+          "id": "c",
+          "text": "R.layout.save"
+        },
+        {
+          "id": "d",
+          "text": "@+layout/save"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The + in @+id/name declares a new resource ID if necessary.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 13"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m6-04",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A LinearLayout should place children one above another. Which orientation is needed?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "vertical"
+        },
+        {
+          "id": "b",
+          "text": "horizontal"
+        },
+        {
+          "id": "c",
+          "text": "grid"
+        },
+        {
+          "id": "d",
+          "text": "relative"
+        }
+      ],
+      "answer": "a",
+      "explanation": "LinearLayout orientation controls whether children are arranged vertically or horizontally.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 20"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m6-05",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A label must be placed to the left of another view. Which layout described in the module directly supports relative positions?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "RelativeLayout"
+        },
+        {
+          "id": "b",
+          "text": "Toast"
+        },
+        {
+          "id": "c",
+          "text": "JSONObject"
+        },
+        {
+          "id": "d",
+          "text": "TableRow"
+        }
+      ],
+      "answer": "a",
+      "explanation": "RelativeLayout positions children relative to one another or their parent.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 23"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m6-06",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A ListView needs to turn data items into row views. Which intermediary performs that task?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Adapter"
+        },
+        {
+          "id": "b",
+          "text": "Notification channel"
+        },
+        {
+          "id": "c",
+          "text": "Resource compiler"
+        },
+        {
+          "id": "d",
+          "text": "Lifecycle callback"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The adapter bridges the dataset and adapter view, generating item views.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 37"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m6-07",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A form allows several independent preferences to be enabled at once. Which control is appropriate?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "CheckBox"
+        },
+        {
+          "id": "b",
+          "text": "RadioGroup with one selection"
+        },
+        {
+          "id": "c",
+          "text": "Spinner with one selection"
+        },
+        {
+          "id": "d",
+          "text": "ProgressBar"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The controls slide recommends checkboxes for options that are not mutually exclusive.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 51"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m6-08",
+      "module": 6,
+      "type": "true_false",
+      "prompt": "The module describes both XML declaration and runtime creation of UI elements.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module explicitly lists both UI declaration techniques.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 6"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m6-09",
+      "module": 6,
+      "type": "true_false",
+      "prompt": "TableLayout is described as drawing borders around every table cell by default.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The TableLayout slide says it does not display borders around rows, columns, or cells.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 30"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m6-10",
+      "module": 6,
+      "type": "true_false",
+      "prompt": "A WebView can display a remote web page inside an activity layout.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The WebView slide describes displaying local HTML and remote pages.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 34"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m7-01",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "A button should open a known activity class within the app. Which intent type fits?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Explicit intent"
+        },
+        {
+          "id": "b",
+          "text": "Implicit intent"
+        },
+        {
+          "id": "c",
+          "text": "JSON intent"
+        },
+        {
+          "id": "d",
+          "text": "Layout intent"
+        }
+      ],
+      "answer": "a",
+      "explanation": "An explicit intent names its target component.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 6"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m7-02",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "An app describes an operation without naming the destination component. Which intent type is this?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Implicit intent"
+        },
+        {
+          "id": "b",
+          "text": "Explicit intent"
+        },
+        {
+          "id": "c",
+          "text": "Cursor intent"
+        },
+        {
+          "id": "d",
+          "text": "Resource intent"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The implicit-intent slide says the component name is not specified.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 7"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m7-03",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "A sending activity needs to add an item ID to an intent. Which method is shown for adding a key-value extra?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "putExtra()"
+        },
+        {
+          "id": "b",
+          "text": "getExtras()"
+        },
+        {
+          "id": "c",
+          "text": "onStop()"
+        },
+        {
+          "id": "d",
+          "text": "moveToNext()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "putExtra() attaches data to the outgoing Intent.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m7-04",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "A receiving activity needs the bundle attached to its incoming Intent. Which method does the module identify?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "getExtras()"
+        },
+        {
+          "id": "b",
+          "text": "putExtra()"
+        },
+        {
+          "id": "c",
+          "text": "setGravity()"
+        },
+        {
+          "id": "d",
+          "text": "query()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The receiving side calls getExtras() to obtain attached extra data.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 9"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m7-05",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "An intent carries a mapping from string keys to values. Which object represents that mapping?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bundle"
+        },
+        {
+          "id": "b",
+          "text": "ViewGroup"
+        },
+        {
+          "id": "c",
+          "text": "NotificationChannel"
+        },
+        {
+          "id": "d",
+          "text": "Cursor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A Bundle is described as a mapping from String keys to values.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m7-06",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "Besides launching activities, which purpose does the intent overview mention?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sending a broadcast to interested receivers"
+        },
+        {
+          "id": "b",
+          "text": "Drawing an XML layout without views"
+        },
+        {
+          "id": "c",
+          "text": "Creating a SQL table automatically"
+        },
+        {
+          "id": "d",
+          "text": "Replacing the Android kernel"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide describes using intents with broadcasts and services as well as activities.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 3"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m7-07",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "Which statement best describes the role of an Intent?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "It carries an abstract description of an operation"
+        },
+        {
+          "id": "b",
+          "text": "It is itself the screen layout"
+        },
+        {
+          "id": "c",
+          "text": "It permanently stores database rows"
+        },
+        {
+          "id": "d",
+          "text": "It is the device hardware driver"
+        }
+      ],
+      "answer": "a",
+      "explanation": "An Intent is a passive data structure describing an operation.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 3"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m7-08",
+      "module": 7,
+      "type": "true_false",
+      "prompt": "An implicit intent leaves its component name unspecified.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The implicit intent slide says the target component name is left blank.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 7"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m7-09",
+      "module": 7,
+      "type": "true_false",
+      "prompt": "putExtra() reads extras from a received intent.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "putExtra() adds data; getExtras() retrieves the attached Bundle.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m7-10",
+      "module": 7,
+      "type": "true_false",
+      "prompt": "An explicit intent can designate a component by name.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The explicit-intent slide says the target component is designated by name.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m8-01",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "An operation needs brief feedback while the current screen stays interactive. Which UI mechanism fits?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Toast"
+        },
+        {
+          "id": "b",
+          "text": "Database contract"
+        },
+        {
+          "id": "c",
+          "text": "Content provider"
+        },
+        {
+          "id": "d",
+          "text": "Layout resource"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A toast is a short popup that leaves the current activity visible and interactive.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m8-02",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "After calling Toast.makeText(), which method displays the toast?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "show()"
+        },
+        {
+          "id": "b",
+          "text": "notify()"
+        },
+        {
+          "id": "c",
+          "text": "query()"
+        },
+        {
+          "id": "d",
+          "text": "getExtras()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The toast creation slide uses show() to display the object.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m8-03",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Where does a user open detailed notification entries?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Notification drawer"
+        },
+        {
+          "id": "b",
+          "text": "Project editor"
+        },
+        {
+          "id": "c",
+          "text": "Resource folder"
+        },
+        {
+          "id": "d",
+          "text": "Database schema"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module identifies the notification drawer as the place to see details.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m8-04",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Which builder method assigns the notification’s small icon?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "setSmallIcon()"
+        },
+        {
+          "id": "b",
+          "text": "setContentText()"
+        },
+        {
+          "id": "c",
+          "text": "setContentTitle()"
+        },
+        {
+          "id": "d",
+          "text": "getBoolean()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "setSmallIcon() sets the notification’s small icon.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 19"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m8-05",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "A notification targets Android 8.0 or later. What system registration does the course describe?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Register a notification channel"
+        },
+        {
+          "id": "b",
+          "text": "Register a SQL cursor"
+        },
+        {
+          "id": "c",
+          "text": "Register an XML root"
+        },
+        {
+          "id": "d",
+          "text": "Register a Kotlin comment"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module says to register a NotificationChannel before delivery on Android 8.0 and later.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 22"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m8-06",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "A notification should open an activity when tapped. What does setContentIntent() accept?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A PendingIntent"
+        },
+        {
+          "id": "b",
+          "text": "A Cursor"
+        },
+        {
+          "id": "c",
+          "text": "A ContentValues object"
+        },
+        {
+          "id": "d",
+          "text": "A TableRow"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The course uses a PendingIntent as the notification content intent.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 24"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m8-07",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "A notification needs a later update. What identifier should be saved when notify() is called?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The notification ID"
+        },
+        {
+          "id": "b",
+          "text": "The JSON field count"
+        },
+        {
+          "id": "c",
+          "text": "The layout’s root class"
+        },
+        {
+          "id": "d",
+          "text": "The current cursor row"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module says to retain the notification ID to update or remove it.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 26"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m8-08",
+      "module": 8,
+      "type": "true_false",
+      "prompt": "On supported launchers, users can long-press an app icon to see its notifications.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The badge slide describes a long-press menu for app notifications.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 16"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m8-09",
+      "module": 8,
+      "type": "true_false",
+      "prompt": "Setting channel importance guarantees identical behavior regardless of user settings.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The slide explains that system factors and user settings can change alert behavior.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 23"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m8-10",
+      "module": 8,
+      "type": "true_false",
+      "prompt": "A heads-up notification can appear in front of the foreground app.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The heads-up notification slide illustrates a brief floating window.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m9-01",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "A team centralizes database table and column names so the same names are reused in code. What class does the module recommend?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A contract class"
+        },
+        {
+          "id": "b",
+          "text": "A notification builder"
+        },
+        {
+          "id": "c",
+          "text": "An activity layout"
+        },
+        {
+          "id": "d",
+          "text": "An intent filter"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The contract class contains shared constants for schema names.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m9-02",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "Which helper class manages creation and updating of the app’s SQLite database?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "SQLiteOpenHelper"
+        },
+        {
+          "id": "b",
+          "text": "JSONObject"
+        },
+        {
+          "id": "c",
+          "text": "Toast"
+        },
+        {
+          "id": "d",
+          "text": "ViewGroup"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The course identifies SQLiteOpenHelper for database management.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 8"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m9-03",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "A new row’s values must be supplied to insert(). Which object holds them?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ContentValues"
+        },
+        {
+          "id": "b",
+          "text": "PendingIntent"
+        },
+        {
+          "id": "c",
+          "text": "JSONArray"
+        },
+        {
+          "id": "d",
+          "text": "TableLayout"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The insert example uses ContentValues to provide row values.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m9-04",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "A query should return only a selected set of columns. Which argument represents that selection?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Projection"
+        },
+        {
+          "id": "b",
+          "text": "Notification importance"
+        },
+        {
+          "id": "c",
+          "text": "Toast gravity"
+        },
+        {
+          "id": "d",
+          "text": "Activity orientation"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The projection describes which columns the query should return.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m9-05",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "A Cursor has just been returned. What must happen before reading its first row?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Move it to a result row"
+        },
+        {
+          "id": "b",
+          "text": "Set a notification channel"
+        },
+        {
+          "id": "c",
+          "text": "Declare an intent filter"
+        },
+        {
+          "id": "d",
+          "text": "Rebuild the layout"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The cursor begins at position -1; a move method positions it on a row.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 13"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m9-06",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "A developer has a column name and needs its cursor index. Which method does the module mention?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "getColumnIndex()"
+        },
+        {
+          "id": "b",
+          "text": "getExtras()"
+        },
+        {
+          "id": "c",
+          "text": "setPriority()"
+        },
+        {
+          "id": "d",
+          "text": "onRestart()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The cursor slide lists getColumnIndex() and getColumnIndexOrThrow().",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 13"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m9-07",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "A delete operation removes several rows. What does its return value indicate?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Number of rows deleted"
+        },
+        {
+          "id": "b",
+          "text": "A list of activity names"
+        },
+        {
+          "id": "c",
+          "text": "The database file size"
+        },
+        {
+          "id": "d",
+          "text": "The number of JSON fields"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide says delete() returns the number of deleted rows.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 15"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m9-08",
+      "module": 9,
+      "type": "true_false",
+      "prompt": "Closing a cursor when finished releases its resources.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module instructs closing the Cursor after iteration.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 14"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m9-09",
+      "module": 9,
+      "type": "true_false",
+      "prompt": "The course says a JDBC connection is mandatory for local SQLite access.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The introduction says no JDBC or ODBC connection is required.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 3"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m9-10",
+      "module": 9,
+      "type": "true_false",
+      "prompt": "update() can change a subset of rows using values and selection criteria.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The update slide describes ContentValues combined with WHERE criteria.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 16"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m10-01",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "A developer needs a lightweight format for transporting structured data. Which format is the focus of this module?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSON"
+        },
+        {
+          "id": "b",
+          "text": "An activity lifecycle"
+        },
+        {
+          "id": "c",
+          "text": "A ViewGroup"
+        },
+        {
+          "id": "d",
+          "text": "A toast"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes JSON as a lightweight format for storing and transporting data.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m10-02",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which characters surround a JSON array?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[ and ]"
+        },
+        {
+          "id": "b",
+          "text": "{ and }"
+        },
+        {
+          "id": "c",
+          "text": "( and )"
+        },
+        {
+          "id": "d",
+          "text": "< and >"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Square brackets enclose arrays.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m10-03",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which characters surround a JSON object?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{ and }"
+        },
+        {
+          "id": "b",
+          "text": "[ and ]"
+        },
+        {
+          "id": "c",
+          "text": "( and )"
+        },
+        {
+          "id": "d",
+          "text": "< and >"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Curly braces enclose JSON objects.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m10-04",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "In a JSON object, what follows a quoted field name before its value?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A colon"
+        },
+        {
+          "id": "b",
+          "text": "A semicolon"
+        },
+        {
+          "id": "c",
+          "text": "An equals sign"
+        },
+        {
+          "id": "d",
+          "text": "A slash"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module shows a quoted name followed by a colon and value.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m10-05",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which class from the module represents JSON arrays?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSONArray"
+        },
+        {
+          "id": "b",
+          "text": "SQLiteOpenHelper"
+        },
+        {
+          "id": "c",
+          "text": "TextView"
+        },
+        {
+          "id": "d",
+          "text": "PendingIntent"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The parser slide lists JSONArray among the classes for JSON.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m10-06",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "A JSON field named score contains an integer. Which JSONObject getter is listed for it?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "getInt(\"score\")"
+        },
+        {
+          "id": "b",
+          "text": "getBoolean(\"score\")"
+        },
+        {
+          "id": "c",
+          "text": "length(\"score\")"
+        },
+        {
+          "id": "d",
+          "text": "onStart(\"score\")"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The method table describes getInt(String name) for integer values.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 12"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m10-07",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which JSONObject method counts name/value mappings?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "length()"
+        },
+        {
+          "id": "b",
+          "text": "moveToNext()"
+        },
+        {
+          "id": "c",
+          "text": "putExtra()"
+        },
+        {
+          "id": "d",
+          "text": "setSmallIcon()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "JSONObject.length() returns the number of name/value mappings.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 12"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "final-m10-08",
+      "module": 10,
+      "type": "true_false",
+      "prompt": "JSONObject.names() returns an array containing the object’s string names.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The methods table describes names() as returning an array of string names.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 12"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "final-m10-09",
+      "module": 10,
+      "type": "true_false",
+      "prompt": "Curly braces denote an array and square brackets denote an object.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The slide assigns curly braces to objects and square brackets to arrays.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 4"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "final-m10-10",
+      "module": 10,
+      "type": "true_false",
+      "prompt": "getBoolean() returns the boolean associated with a key.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module’s method table describes getBoolean(String name).",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}

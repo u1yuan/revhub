@@ -13,6 +13,40 @@ function GuideArtifact({ guide, onRetry }: { guide: CatalogStudyGuide; onRetry: 
   const [state, setState] = useState<ArtifactState>({ status: "loading" });
   const [rendered, setRendered] = useState(false);
   const timeout = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const frame = useRef<HTMLIFrameElement>(null);
+  // The sandbox has an opaque origin. Scope persistence to this guide's flags.
+  useEffect(() => {
+    const match = /^\/study-guides\/mobprog\/(sa1|sa2|sa3|final)-study-guide\.html$/.exec(guide.artifactPath);
+    if (!match) return;
+    const key = `revhub:mobprog:guide:${match[1]}:v1`;
+    const onMessage = (event: MessageEvent) => {
+      if (event.source !== frame.current?.contentWindow || !event.data || event.data.key !== key) return;
+      if (event.data.type === "mobprog-guide-navigate") {
+        window.location.assign(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/courses/mobprog/${match[1]}-mock-exam/`);
+        return;
+      }
+      if (event.data.type !== "mobprog-guide-save" && event.data.type !== "mobprog-guide-request") return;
+      let ok = true;
+      let value: Record<string, boolean> = {};
+      try {
+        if (event.data.type === "mobprog-guide-save") {
+          const raw = event.data.value;
+          if (!raw || typeof raw !== "object" || Array.isArray(raw)) return;
+          for (const [name, flag] of Object.entries(raw)) {
+            if (!/^(?:[1-9]|10)$/.test(name) || typeof flag !== "boolean") return;
+            value[name] = flag;
+          }
+          localStorage.setItem(key, JSON.stringify(value));
+        } else {
+          const raw = JSON.parse(localStorage.getItem(key) ?? "{}");
+          if (raw && typeof raw === "object" && !Array.isArray(raw)) value = raw;
+        }
+      } catch { ok = false; }
+      frame.current?.contentWindow?.postMessage({ type: "mobprog-guide-load", key, value, ok }, "*");
+    };
+    window.addEventListener("message", onMessage);
+    return () => window.removeEventListener("message", onMessage);
+  }, [guide.artifactPath]);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -53,7 +87,7 @@ function GuideArtifact({ guide, onRetry }: { guide: CatalogStudyGuide; onRetry: 
 
   return <>
     {(!rendered || state.status === "loading") && <div className="reader-state reader-state--loading" role="status">Loading study guide…</div>}
-    {state.status === "ready" && <iframe className="reader-artifact" title={guide.title}
+    {state.status === "ready" && <iframe ref={frame} className="reader-artifact" title={guide.title}
       sandbox="allow-scripts" referrerPolicy="no-referrer" srcDoc={state.html}
       onLoad={() => { clearTimeout(timeout.current); setRendered(true); }} />}
   </>;

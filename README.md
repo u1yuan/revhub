@@ -367,3 +367,27 @@ feedback, results, and code excerpts at desktop and 360px widths.
 To check the missed-question retry in a local browser, start the app with
 `npm run dev`, then run `node scripts/e2e-incorrect-retry.cjs`. The walkthrough
 checks the result button, subset order, refresh restoration, and retry score.
+
+## Mobile Programming
+
+Mobile Programming has four native assessments and interactive guides:
+
+| Assessment | Route | Coverage | Questions | Exam timer |
+| --- | --- | --- | ---: | ---: |
+| SA1 | `/courses/mobprog/sa1-mock-exam/` | Modules 1–4 | 50 | 60 min |
+| SA2 | `/courses/mobprog/sa2-mock-exam/` | Modules 5–7 | 50 | 60 min |
+| SA3 | `/courses/mobprog/sa3-mock-exam/` | Modules 8–10 | 50 | 60 min |
+| Final | `/courses/mobprog/final-mock-exam/` | Modules 1–10 | 100 | 120 min |
+
+Each assessment uses the shared player, shuffled questions and choices, locked submitted answers and no backtracking. Prep is untimed; Exam hides feedback until results. Each has independent per-tab attempt storage. The course study-guide reader has four self-contained guides with module lessons, recall checks and locally saved completion. These are study aids, not secure examinations.
+
+The source manifest and hashes are recorded in `data/sources/mobprog-manifest.json`; authoring banks contain source PDF page locators, keys and explanations. To validate and regenerate a bank (replace `sa1` with `sa2`, `sa3`, or `final`):
+
+```sh
+python ~/.codex/skills/html-reviewer/scripts/build_reviewer.py data/sources/mobprog-sa1-mock-exam.json --validate-only
+python scripts/import-mobprog.py data/sources/mobprog-sa1-mock-exam.json
+python scripts/import-mobprog.py data/sources/mobprog-sa1-mock-exam.json --check
+python scripts/build-mobprog-guides.py
+```
+
+Run `node --test --test-isolation=none "tests/**/*.test.ts"` for the test suite and the two `scripts/e2e-mobprog*.cjs` scripts against a locally served static export for browser checks.

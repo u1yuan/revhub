@@ -1,0 +1,70 @@
+{
+  "source_directory": "C:/Users/yuanw/Documents/TECH/School/1T2627/mobprog/modules",
+  "format": {
+    "file": "MobProg_Format.md",
+    "sha256": "91418a612b8187f37a4ba1d6fb84430e47587c87082b57d2bf1517aa94e5ccf3"
+  },
+  "modules": [
+    {
+      "module": 1,
+      "file": "Module 1 - Introduction to Android (2026).pptx.pdf",
+      "pages": 36,
+      "sha256": "49b9f84ce66d3904a0f10b65e2ed4644f1ad2545fd0ebec5111de418f5b75162"
+    },
+    {
+      "module": 2,
+      "file": "Module 2 - Android Studio.pptx.pdf",
+      "pages": 16,
+      "sha256": "4970020741bae3ea7fc67730bf9c9772e12728b86afec4d52ecda4787d31c552"
+    },
+    {
+      "module": 3,
+      "file": "Module 3 - Kotlin.pptx.pdf",
+      "pages": 37,
+      "sha256": "efb12ac22c88bf0a58537d7eb0422ee95686049da0244a11cfac2978a20deae7"
+    },
+    {
+      "module": 4,
+      "file": "Module 4 - Application Components and Resources.pptx.pdf",
+      "pages": 25,
+      "sha256": "85d949788c03b7a8ecd4e5f1bc82bbc227b31a68bb0f3c72fa0f4728f1f3e0c8"
+    },
+    {
+      "module": 5,
+      "file": "Module 5 - Activities.pptx.pdf",
+      "pages": 21,
+      "sha256": "3d583ac9dd988c355082ac1087a004de563ddaec878605b151a25198378741b1"
+    },
+    {
+      "module": 6,
+      "file": "Module 6 - Android User Interface.pptx.pdf",
+      "pages": 61,
+      "sha256": "a836c65ccdb82db62361377c6745394c48072d8abcf4c429ba768c7e8f2ff6bb"
+    },
+    {
+      "module": 7,
+      "file": "Module 7 - Intents.pptx.pdf",
+      "pages": 17,
+      "sha256": "bb040014fd69bf7e998f19b7b47180ededa179b861774a6f99ae4b66f82b24c8"
+    },
+    {
+      "module": 8,
+      "file": "Module 8 - Notifications.pptx.pdf",
+      "pages": 28,
+      "sha256": "7577ee878fec1e7e7cccd73fed9621c34dad54e63bb5cbd16cabe114342b5ff2"
+    },
+    {
+      "module": 9,
+      "file": "Module 9- SQLite.pptx.pdf",
+      "pages": 20,
+      "sha256": "df83ff351cd93b2c99deb342bcf4f2beb9ec5f71c534ab8a9ee5fed1640f6a63"
+    },
+    {
+      "module": 10,
+      "file": "Module 10 - JSON Parser.pptx.pdf",
+      "pages": 15,
+      "sha256": "c014d435251a639dd20600e5e5e0056dbd92ffd8700f8f9878f8c132b678306e"
+    }
+  ],
+  "note": "Page locators in the authored banks refer to the PDF page numbers in this manifest."
+}

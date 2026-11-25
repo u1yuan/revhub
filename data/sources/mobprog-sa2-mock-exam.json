@@ -1,0 +1,1391 @@
+{
+  "id": "mobprog-sa2-mock-exam",
+  "title": "SA2 Mock Exam",
+  "settings": {
+    "durationMinutes": 60,
+    "shuffleQuestions": true,
+    "shuffleChoices": true
+  },
+  "questions": [
+    {
+      "id": "sa2-m5-01",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "An Android activity normally represents",
+      "choices": [
+        {
+          "id": "a",
+          "text": "a screen with a user interface"
+        },
+        {
+          "id": "b",
+          "text": "a SQL table"
+        },
+        {
+          "id": "c",
+          "text": "a compiler"
+        },
+        {
+          "id": "d",
+          "text": "a phone battery"
+        }
+      ],
+      "answer": "a",
+      "explanation": "An activity represents one screen of an Android application’s user interface.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m5-02",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "The first callback when an activity is created is",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onCreate()"
+        },
+        {
+          "id": "b",
+          "text": "onStop()"
+        },
+        {
+          "id": "c",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "d",
+          "text": "onRestart()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "onCreate() is the first callback when the activity is created.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m5-03",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "The callback associated with an activity becoming visible is",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onStart()"
+        },
+        {
+          "id": "b",
+          "text": "onStop()"
+        },
+        {
+          "id": "c",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "d",
+          "text": "onRestart()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "onStart() is associated with the activity becoming visible.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m5-04",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "The callback associated with the user starting to interact is",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onResume()"
+        },
+        {
+          "id": "b",
+          "text": "onStop()"
+        },
+        {
+          "id": "c",
+          "text": "onCreate()"
+        },
+        {
+          "id": "d",
+          "text": "onDestroy()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module associates onResume() with the user beginning to interact.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m5-05",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "The callback associated with an activity becoming invisible is",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onStop()"
+        },
+        {
+          "id": "b",
+          "text": "onStart()"
+        },
+        {
+          "id": "c",
+          "text": "onCreate()"
+        },
+        {
+          "id": "d",
+          "text": "onResume()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "onStop() is called when the activity is no longer visible.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m5-06",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "The callback associated with restarting after stopping is",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onRestart()"
+        },
+        {
+          "id": "b",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "c",
+          "text": "onPause()"
+        },
+        {
+          "id": "d",
+          "text": "onCreate()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "onRestart() is called when a stopped activity restarts.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m5-07",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "The callback called before an activity is destroyed is",
+      "choices": [
+        {
+          "id": "a",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "b",
+          "text": "onStart()"
+        },
+        {
+          "id": "c",
+          "text": "onResume()"
+        },
+        {
+          "id": "d",
+          "text": "onRestart()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "onDestroy() is called before the activity is destroyed.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m5-08",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "Where does the module place an activity declaration?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Inside the application element of the manifest"
+        },
+        {
+          "id": "b",
+          "text": "In strings.xml"
+        },
+        {
+          "id": "c",
+          "text": "In a SQLite table"
+        },
+        {
+          "id": "d",
+          "text": "In the status bar"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The activity element is declared as a child of the application element in the manifest.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 10"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m5-09",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "Which example file contains Kotlin activity code?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "MainActivity.kt"
+        },
+        {
+          "id": "b",
+          "text": "activity_main.xml"
+        },
+        {
+          "id": "c",
+          "text": "colors.xml"
+        },
+        {
+          "id": "d",
+          "text": "AndroidManifest.xml"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The example uses MainActivity.kt for Kotlin activity code.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 15"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m5-10",
+      "module": 5,
+      "type": "mcq",
+      "prompt": "Which example file defines the main activity layout?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "activity_main.xml"
+        },
+        {
+          "id": "b",
+          "text": "MainActivity.kt"
+        },
+        {
+          "id": "c",
+          "text": "settings.gradle"
+        },
+        {
+          "id": "d",
+          "text": "README.md"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The example uses activity_main.xml for the activity layout.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 15"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m5-11",
+      "module": 5,
+      "type": "true_false",
+      "prompt": "The module describes an activity as a subclass of android.app.Activity.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The activity-creation slide describes subclassing android.app.Activity.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 9"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m5-12",
+      "module": 5,
+      "type": "true_false",
+      "prompt": "The module example loads the activity interface from a file under res/layout/.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The activity-creation slide explains that the UI is loaded from the layout resource directory.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 11"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m5-13",
+      "module": 5,
+      "type": "true_false",
+      "prompt": "The module overview says the app starts by showing its main activity.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The activity overview describes starting with the main activity.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 3"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m5-14",
+      "module": 5,
+      "type": "true_false",
+      "prompt": "The module describes activity interfaces as always consisting of a database table.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The module describes activity interfaces through layouts and UI components, not as database tables.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m5-15",
+      "module": 5,
+      "type": "true_false",
+      "prompt": "The module demonstrates running the example application on an emulator.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The example describes running the project using an emulator.",
+      "sources": [
+        "Module 5 - Activities.pptx.pdf, page 19"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m6-01",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which object usually draws something the user sees and interacts with?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "View"
+        },
+        {
+          "id": "b",
+          "text": "Intent"
+        },
+        {
+          "id": "c",
+          "text": "Bundle"
+        },
+        {
+          "id": "d",
+          "text": "Service"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A View usually draws something visible that a user can interact with.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m6-02",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A ViewGroup is described as",
+      "choices": [
+        {
+          "id": "a",
+          "text": "a container for views and other groups"
+        },
+        {
+          "id": "b",
+          "text": "a compiler"
+        },
+        {
+          "id": "c",
+          "text": "a callback"
+        },
+        {
+          "id": "d",
+          "text": "a network protocol"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A ViewGroup is an invisible container that defines structure for child Views and ViewGroups.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m6-03",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "A layout XML file must contain how many root elements?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Exactly one"
+        },
+        {
+          "id": "b",
+          "text": "None"
+        },
+        {
+          "id": "c",
+          "text": "Exactly two"
+        },
+        {
+          "id": "d",
+          "text": "One per widget"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module requires exactly one root View or ViewGroup in each layout XML file.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m6-04",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which is a View widget?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "TextView"
+        },
+        {
+          "id": "b",
+          "text": "LinearLayout"
+        },
+        {
+          "id": "c",
+          "text": "TableLayout"
+        },
+        {
+          "id": "d",
+          "text": "RelativeLayout"
+        }
+      ],
+      "answer": "a",
+      "explanation": "TextView is a View widget; LinearLayout, TableLayout and RelativeLayout are layout containers.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 6"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m6-05",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which is a supported way to declare views?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Declare them in XML"
+        },
+        {
+          "id": "b",
+          "text": "Only write SQL"
+        },
+        {
+          "id": "c",
+          "text": "Only send broadcasts"
+        },
+        {
+          "id": "d",
+          "text": "Only create JSON"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module lists XML declaration and runtime instantiation as two ways to create UI elements.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-06",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "How is a layout named screen_main referenced in Java?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "R.layout.screen_main"
+        },
+        {
+          "id": "b",
+          "text": "R.string.screen_main"
+        },
+        {
+          "id": "c",
+          "text": "@id/screen_main"
+        },
+        {
+          "id": "d",
+          "text": "R.drawable.screen_main"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Java resource reference for a layout file is R.layout followed by its resource name.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 9"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-07",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which XML syntax declares a new ID named submit?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "@+id/submit"
+        },
+        {
+          "id": "b",
+          "text": "@string/submit"
+        },
+        {
+          "id": "c",
+          "text": "R.layout.submit"
+        },
+        {
+          "id": "d",
+          "text": "@+layout/submit"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The + in @+id/name declares a resource ID if it does not already exist.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 13"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-08",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which attribute controls LinearLayout direction?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "android:orientation"
+        },
+        {
+          "id": "b",
+          "text": "android:text"
+        },
+        {
+          "id": "c",
+          "text": "android:id"
+        },
+        {
+          "id": "d",
+          "text": "android:visibility"
+        }
+      ],
+      "answer": "a",
+      "explanation": "LinearLayout uses android:orientation to choose horizontal or vertical arrangement.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 20"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-09",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which layout positions children relative to each other or their parent?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "RelativeLayout"
+        },
+        {
+          "id": "b",
+          "text": "TableLayout"
+        },
+        {
+          "id": "c",
+          "text": "WebView"
+        },
+        {
+          "id": "d",
+          "text": "TextView"
+        }
+      ],
+      "answer": "a",
+      "explanation": "RelativeLayout places children relative to one another or to their parent.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 23"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-10",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "How are multiple children added to a FrameLayout?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "In a stack"
+        },
+        {
+          "id": "b",
+          "text": "In a SQL table"
+        },
+        {
+          "id": "c",
+          "text": "Always in one row"
+        },
+        {
+          "id": "d",
+          "text": "As intent extras"
+        }
+      ],
+      "answer": "a",
+      "explanation": "FrameLayout can stack multiple children, with the most recently added child on top.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 27"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m6-11",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which layout arranges children in rows and columns?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "TableLayout"
+        },
+        {
+          "id": "b",
+          "text": "FrameLayout"
+        },
+        {
+          "id": "c",
+          "text": "BroadcastReceiver"
+        },
+        {
+          "id": "d",
+          "text": "Toast"
+        }
+      ],
+      "answer": "a",
+      "explanation": "TableLayout arranges child views in rows and columns.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 30"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-12",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which component displays web content inside an activity?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "WebView"
+        },
+        {
+          "id": "b",
+          "text": "Bundle"
+        },
+        {
+          "id": "c",
+          "text": "ServiceConnection"
+        },
+        {
+          "id": "d",
+          "text": "ContentResolver"
+        }
+      ],
+      "answer": "a",
+      "explanation": "WebView displays static HTML or remote web content in an activity layout.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 34"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-13",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "What supplies item views to a ListView?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "An adapter"
+        },
+        {
+          "id": "b",
+          "text": "A color resource"
+        },
+        {
+          "id": "c",
+          "text": "A lifecycle callback"
+        },
+        {
+          "id": "d",
+          "text": "A permission"
+        }
+      ],
+      "answer": "a",
+      "explanation": "An adapter bridges a data source and ListView, generating views for items.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 37"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m6-14",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which component displays items in a scrollable two-dimensional grid?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "GridView"
+        },
+        {
+          "id": "b",
+          "text": "TextView"
+        },
+        {
+          "id": "c",
+          "text": "LinearLayout"
+        },
+        {
+          "id": "d",
+          "text": "Toast"
+        }
+      ],
+      "answer": "a",
+      "explanation": "GridView displays items in a scrollable two-dimensional grid.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 42"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-15",
+      "module": 6,
+      "type": "mcq",
+      "prompt": "Which control allows a user to select one value from a dropdown?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Spinner"
+        },
+        {
+          "id": "b",
+          "text": "ProgressBar"
+        },
+        {
+          "id": "c",
+          "text": "DatePicker"
+        },
+        {
+          "id": "d",
+          "text": "CheckBox"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A Spinner presents a drop-down list for selecting one value.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 51"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m6-16",
+      "module": 6,
+      "type": "true_false",
+      "prompt": "Views can be instantiated at runtime.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module explicitly describes instantiating layout elements at runtime.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 6"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m6-17",
+      "module": 6,
+      "type": "true_false",
+      "prompt": "The module says a layout resource file’s filename is used as its resource ID.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The layout-resource slide states that the filename is used as the resource ID.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 9"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-18",
+      "module": 6,
+      "type": "true_false",
+      "prompt": "TableLayout automatically displays borders around rows and cells.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The TableLayout slide says it does not display row, column, or cell borders.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 30"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-19",
+      "module": 6,
+      "type": "true_false",
+      "prompt": "Checkboxes suit options that are not mutually exclusive.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The controls slide recommends checkboxes for options that are not mutually exclusive.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 51"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m6-20",
+      "module": 6,
+      "type": "true_false",
+      "prompt": "A registered event listener can receive a callback after user interaction.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The listener interface receives a callback when interaction triggers its registered View.",
+      "sources": [
+        "Module 6 - Android User Interface.pptx.pdf, page 56"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m7-01",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "An Intent is",
+      "choices": [
+        {
+          "id": "a",
+          "text": "an abstract description of an operation"
+        },
+        {
+          "id": "b",
+          "text": "a database table"
+        },
+        {
+          "id": "c",
+          "text": "a layout root"
+        },
+        {
+          "id": "d",
+          "text": "a screen pixel"
+        }
+      ],
+      "answer": "a",
+      "explanation": "An Intent holds an abstract description of an operation to perform.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m7-02",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "Which method is used to launch an activity with an intent?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "startActivity()"
+        },
+        {
+          "id": "b",
+          "text": "openRawResource()"
+        },
+        {
+          "id": "c",
+          "text": "onDestroy()"
+        },
+        {
+          "id": "d",
+          "text": "getJSONObject()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "startActivity() can launch an activity using an Intent.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m7-03",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "An explicit intent",
+      "choices": [
+        {
+          "id": "a",
+          "text": "names the target component"
+        },
+        {
+          "id": "b",
+          "text": "cannot carry data"
+        },
+        {
+          "id": "c",
+          "text": "cannot launch activities"
+        },
+        {
+          "id": "d",
+          "text": "must contain JSON"
+        }
+      ],
+      "answer": "a",
+      "explanation": "An explicit intent designates the target component by name.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 6"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m7-04",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "An implicit intent",
+      "choices": [
+        {
+          "id": "a",
+          "text": "does not name a target component"
+        },
+        {
+          "id": "b",
+          "text": "must name a target class"
+        },
+        {
+          "id": "c",
+          "text": "stores only colors"
+        },
+        {
+          "id": "d",
+          "text": "is a layout"
+        }
+      ],
+      "answer": "a",
+      "explanation": "An implicit intent leaves the component name unspecified.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 7"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m7-05",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "Which is a typical explicit-intent use in the module?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Starting a sister activity"
+        },
+        {
+          "id": "b",
+          "text": "Defining a color"
+        },
+        {
+          "id": "c",
+          "text": "Drawing a progress bar"
+        },
+        {
+          "id": "d",
+          "text": "Declaring an SQL schema"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module gives launching a sister activity as an example of an explicit intent.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m7-06",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "Which method attaches a key-value extra to an intent?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "putExtra()"
+        },
+        {
+          "id": "b",
+          "text": "onStop()"
+        },
+        {
+          "id": "c",
+          "text": "setContentView()"
+        },
+        {
+          "id": "d",
+          "text": "getXML()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "putExtra() attaches a key-value pair to the Intent.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m7-07",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "Which method does a recipient use to obtain the attached Bundle?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "getExtras()"
+        },
+        {
+          "id": "b",
+          "text": "putExtra()"
+        },
+        {
+          "id": "c",
+          "text": "onCreate()"
+        },
+        {
+          "id": "d",
+          "text": "makeText()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The receiving component calls getExtras() to obtain the attached Bundle.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 9"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m7-08",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "A Bundle maps which keys to values?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "String keys"
+        },
+        {
+          "id": "b",
+          "text": "Only integer positions"
+        },
+        {
+          "id": "c",
+          "text": "Resource files"
+        },
+        {
+          "id": "d",
+          "text": "Lifecycle callbacks"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A Bundle maps String keys to values.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m7-09",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "Which component can an intent communicate with besides an activity?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A background service"
+        },
+        {
+          "id": "b",
+          "text": "Only an XML layout"
+        },
+        {
+          "id": "c",
+          "text": "Only a TextView"
+        },
+        {
+          "id": "d",
+          "text": "The compiler"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module also describes using intents to start or bind a background service.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 3"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m7-10",
+      "module": 7,
+      "type": "mcq",
+      "prompt": "Key-value data attached to an intent is called",
+      "choices": [
+        {
+          "id": "a",
+          "text": "extras"
+        },
+        {
+          "id": "b",
+          "text": "fragments"
+        },
+        {
+          "id": "c",
+          "text": "layouts"
+        },
+        {
+          "id": "d",
+          "text": "drawables"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The key-value data attached to an Intent is called extras.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m7-11",
+      "module": 7,
+      "type": "true_false",
+      "prompt": "The intent overview describes an Intent object as a passive data structure.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The overview calls an Intent object a passive data structure describing an operation.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa2-m7-12",
+      "module": 7,
+      "type": "true_false",
+      "prompt": "The intent overview says startService(Intent) can communicate with a background service.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module names startService(Intent) for service communication.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 3"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m7-13",
+      "module": 7,
+      "type": "true_false",
+      "prompt": "The implicit-intent slide notes that implicit intents are often used to activate components in other applications.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The implicit-intent slide describes activation of components in other applications.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 7"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa2-m7-14",
+      "module": 7,
+      "type": "true_false",
+      "prompt": "The receiving component uses putExtras() to retrieve the attached bundle.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The recipient uses getExtras() to retrieve the attached Bundle.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 9"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa2-m7-15",
+      "module": 7,
+      "type": "true_false",
+      "prompt": "The receiving activity can use getExtras() to obtain an attached Bundle.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes using Intent.getExtras() in the target activity to obtain the Bundle.",
+      "sources": [
+        "Module 7 - Intents.pptx.pdf, page 13"
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}

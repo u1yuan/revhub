@@ -51,6 +51,8 @@ export function resolveBank(data: DataSet, course: CatalogCourse, a: CatalogAsse
     topic: a.topic,
     questionCount: a.questionCount,
     examTimerMinutes: a.examTimerMinutes,
+    shuffleQuestions: a.shuffleQuestions,
+    shuffleChoices: a.shuffleChoices,
     questions,
   };
 }

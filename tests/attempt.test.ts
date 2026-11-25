@@ -202,3 +202,25 @@ test("retry restore rejects altered selection, answer gaps, and answers outside 
   assert.equal(validateAttempt(m5, { ...retry, questionIds: [m5.questions[1]!.id, m5.questions[2]!.id], answers: { [m5.questions[0]!.id]: right(0) } }), null);
   assert.equal(validateAttempt(m5, { ...retry, index: 2 }), null);
 });
+
+test("shuffled attempts retain their permutations and reject invalid orders", () => {
+  const bank = { ...m5, questions: m5.questions.filter((q) => q.type === "single"), shuffleQuestions: true, shuffleChoices: true };
+  let attempt = newAttempt(bank, "exam", T0);
+  assert.equal(attempt.v, 4);
+  const initial = attemptQuestions(bank, attempt);
+  assert.deepEqual(new Set(initial.map(q => q.id)), new Set(bank.questions.map(q => q.id)));
+  const q = initial[0] as ChoiceQuestion;
+  const answer: Answer = { kind: "choice", choiceIds: q.choices.filter(c => c.correct).map(c => c.id) };
+  attempt = lockAnswer(bank, attempt, answer);
+  saveAttempt(bank.id, attempt);
+  const restored = loadAttempt(bank)!;
+  assert.deepEqual(attemptQuestions(bank, restored), initial);
+  assert.deepEqual(restored.answers[q.id], answer);
+  assert.equal(validateAttempt(bank, { ...attempt, questionIds: [attempt.questionIds![0], attempt.questionIds![0]] }), null);
+  assert.equal(validateAttempt(bank, { ...attempt, choiceOrders: { ...attempt.choiceOrders, [q.id]: [q.choices[0]!.id] } }), null);
+  assert.equal(validateAttempt(bank, { ...attempt, questionIds: attempt.questionIds!.slice(1) }), null);
+  const done = expireIfDue(bank, attempt, T0 + HOUR);
+  const retry = newIncorrectAttempt(bank, done, T0 + HOUR)!;
+  assert.equal(retry.retry, true);
+  assert.ok(validateAttempt(bank, retry));
+});

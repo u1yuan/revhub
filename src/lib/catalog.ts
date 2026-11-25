@@ -12,11 +12,15 @@ import devnetAll from "../../data/assessments/devnet-all.json";
 import devnetPool from "../../data/pools/devnet.json";
 import devnetSa4A from "../../data/assessments/devnet-sa4-mock-exam-set-a.json";
 import devnetSa4B from "../../data/assessments/devnet-sa4-mock-exam-set-b.json";
+import mobprogSa1 from "../../data/assessments/mobprog-sa1-mock-exam.json";
+import mobprogSa2 from "../../data/assessments/mobprog-sa2-mock-exam.json";
+import mobprogSa3 from "../../data/assessments/mobprog-sa3-mock-exam.json";
+import mobprogFinal from "../../data/assessments/mobprog-final-mock-exam.json";
 import type { AssessmentFile, Catalog, QuestionBank, QuestionPool } from "./types.ts";
 import { findAssessment, findCourse, resolveBank, type DataSet } from "./resolve.ts";
 import { findStudyGuide } from "./study-guides.ts";
 
-const files = [softeng1, devnetM5, devnetM6, devnetFa6, devnetAll, devnetSa4A, devnetSa4B, mlSa3, mlSa3B, mlConcepts] as unknown as AssessmentFile[];
+const files = [softeng1, devnetM5, devnetM6, devnetFa6, devnetAll, devnetSa4A, devnetSa4B, mlSa3, mlSa3B, mlConcepts, mobprogSa1, mobprogSa2, mobprogSa3, mobprogFinal] as unknown as AssessmentFile[];
 
 const data: DataSet = {
   catalog: catalogJson as Catalog,

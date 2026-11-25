@@ -1,0 +1,1391 @@
+{
+  "id": "mobprog-sa1-mock-exam",
+  "title": "SA1 Mock Exam",
+  "settings": {
+    "durationMinutes": 60,
+    "shuffleQuestions": true,
+    "shuffleChoices": true
+  },
+  "questions": [
+    {
+      "id": "sa1-m1-01",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which operating system kernel is Android based on?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Linux"
+        },
+        {
+          "id": "b",
+          "text": "Windows NT"
+        },
+        {
+          "id": "c",
+          "text": "Darwin"
+        },
+        {
+          "id": "d",
+          "text": "FreeBSD"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The introduction describes Android as a Linux-based mobile operating system.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m1-02",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which company originally developed Android before its acquisition by Google?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Android Inc."
+        },
+        {
+          "id": "b",
+          "text": "JetBrains"
+        },
+        {
+          "id": "c",
+          "text": "Sun Microsystems"
+        },
+        {
+          "id": "d",
+          "text": "Microsoft"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Android Inc. developed Android before Google bought the company in 2005.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m1-03",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which device carried the first commercial Android version according to the slides?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "HTC Dream"
+        },
+        {
+          "id": "b",
+          "text": "Nexus S"
+        },
+        {
+          "id": "c",
+          "text": "Pixel 3"
+        },
+        {
+          "id": "d",
+          "text": "Galaxy S III"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The early Android history slide identifies the HTC Dream.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m1-04",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which Android release was the first with an official dessert codename?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Android 1.5 Cupcake"
+        },
+        {
+          "id": "b",
+          "text": "Android 1.0"
+        },
+        {
+          "id": "c",
+          "text": "Android 1.6 Donut"
+        },
+        {
+          "id": "d",
+          "text": "Android 2.2 Froyo"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slides identify Cupcake as the first release with an official codename.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 9"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m1-05",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which Android release is associated in the slides with Material Design?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Android 5.0 Lollipop"
+        },
+        {
+          "id": "b",
+          "text": "Android 1.6 Donut"
+        },
+        {
+          "id": "c",
+          "text": "Android 3.0 Honeycomb"
+        },
+        {
+          "id": "d",
+          "text": "Android 7.0 Nougat"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Lollipop slide lists the new Material Design as an interface change.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 18"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m1-06",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which feature is associated with Android 7.0 Nougat in the course slides?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Native split-screen mode"
+        },
+        {
+          "id": "b",
+          "text": "First official dessert codename"
+        },
+        {
+          "id": "c",
+          "text": "First commercial release"
+        },
+        {
+          "id": "d",
+          "text": "No multi-window support"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Nougat slide describes native split-screen and multi-window features.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 20"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m1-07",
+      "module": 1,
+      "type": "mcq",
+      "prompt": "Which layer is listed below the Android framework in the course architecture stack?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Android runtime"
+        },
+        {
+          "id": "b",
+          "text": "Applications"
+        },
+        {
+          "id": "c",
+          "text": "The project editor"
+        },
+        {
+          "id": "d",
+          "text": "A TextView"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The architecture slide lists applications, framework, runtime, platform libraries and kernel.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 33"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m1-08",
+      "module": 1,
+      "type": "true_false",
+      "prompt": "The Android 2.2 Froyo slide lists Wi-Fi hotspot functionality.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Froyo feature slide includes Wi-Fi hotspot support.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 12"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m1-09",
+      "module": 1,
+      "type": "true_false",
+      "prompt": "The Android 10 slide lists a system-wide dark theme.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Android 10 feature list includes a system-wide dark theme.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 23"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m1-10",
+      "module": 1,
+      "type": "true_false",
+      "prompt": "The course architecture stack places the Linux kernel above the application layer.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The applications layer is above the framework and runtime; the Linux kernel is at the base.",
+      "sources": [
+        "Module 1 - Introduction to Android (2026).pptx.pdf, page 33"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m2-11",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "Which tool is listed alongside Android Studio as a prerequisite in the module?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JDK"
+        },
+        {
+          "id": "b",
+          "text": "SQLite browser"
+        },
+        {
+          "id": "c",
+          "text": "Microsoft Excel"
+        },
+        {
+          "id": "d",
+          "text": "A web server"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The prerequisites slide lists the JDK and Android Studio.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m2-12",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "In the project-creation procedure, what menu path starts a new project from an open project?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "File > New > New Project"
+        },
+        {
+          "id": "b",
+          "text": "Edit > Find > Project"
+        },
+        {
+          "id": "c",
+          "text": "Run > Attach Debugger"
+        },
+        {
+          "id": "d",
+          "text": "View > Tool Windows > Terminal"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slides give File > New > New Project as the alternative when a project is already open.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m2-13",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "Which Android Studio area is used to create and modify code?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Editor window"
+        },
+        {
+          "id": "b",
+          "text": "Status bar"
+        },
+        {
+          "id": "c",
+          "text": "Tool window bar"
+        },
+        {
+          "id": "d",
+          "text": "Navigation bar"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes the editor window as the place to create and modify code.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 11"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m2-14",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "Which interface area displays project and IDE status, warnings, and messages?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Status bar"
+        },
+        {
+          "id": "b",
+          "text": "Editor window"
+        },
+        {
+          "id": "c",
+          "text": "Device screen"
+        },
+        {
+          "id": "d",
+          "text": "Project template"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The status bar presents project and IDE status as well as warnings and messages.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m2-15",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "To run the example on a physical phone, which phone setting should be enabled?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "USB debugging"
+        },
+        {
+          "id": "b",
+          "text": "Airplane mode"
+        },
+        {
+          "id": "c",
+          "text": "Screen pinning"
+        },
+        {
+          "id": "d",
+          "text": "Automatic rotation"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The device-running slide instructs students to enable USB debugging through developer options.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 13"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m2-16",
+      "module": 2,
+      "type": "mcq",
+      "prompt": "When configuring an emulator in the described workflow, which setting must be selected?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "An Android SDK version"
+        },
+        {
+          "id": "b",
+          "text": "An SQL table primary key"
+        },
+        {
+          "id": "c",
+          "text": "A broadcast receiver action"
+        },
+        {
+          "id": "d",
+          "text": "A Kotlin extension function"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The emulator instructions include choosing the device characteristics and an Android SDK version.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 14"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m2-17",
+      "module": 2,
+      "type": "true_false",
+      "prompt": "The module presents both a physical device and an emulator as ways to run an application.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide lists running on a real device and running on an emulator.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 12"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m2-18",
+      "module": 2,
+      "type": "true_false",
+      "prompt": "The navigation bar is described as displaying warnings and IDE status.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The navigation bar helps navigate project files; the status bar displays status and warnings.",
+      "sources": [
+        "Module 2 - Android Studio.pptx.pdf, page 11"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m3-19",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which organization developed Kotlin?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JetBrains"
+        },
+        {
+          "id": "b",
+          "text": "Android Inc."
+        },
+        {
+          "id": "c",
+          "text": "Oracle"
+        },
+        {
+          "id": "d",
+          "text": "Mozilla"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The Kotlin introduction identifies JetBrains.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m3-20",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which application domain is listed as a use of Kotlin?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Server-side applications"
+        },
+        {
+          "id": "b",
+          "text": "Only database hardware"
+        },
+        {
+          "id": "c",
+          "text": "Only device drivers"
+        },
+        {
+          "id": "d",
+          "text": "Only spreadsheet formulas"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module lists mobile, web, server-side and data science uses.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m3-21",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which keyword declares a Kotlin function?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "fun"
+        },
+        {
+          "id": "b",
+          "text": "def"
+        },
+        {
+          "id": "c",
+          "text": "function"
+        },
+        {
+          "id": "d",
+          "text": "func"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module identifies fun as the Kotlin function declaration keyword.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 6"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m3-22",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which keyword declares a variable reference that can be reassigned?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "var"
+        },
+        {
+          "id": "b",
+          "text": "val"
+        },
+        {
+          "id": "c",
+          "text": "fun"
+        },
+        {
+          "id": "d",
+          "text": "class"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The var reference can be modified after initialization; val cannot be reassigned.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 8"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m3-23",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "What allows Kotlin to determine a variable type without explicitly writing it in the declaration?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Type inference"
+        },
+        {
+          "id": "b",
+          "text": "Broadcast dispatch"
+        },
+        {
+          "id": "c",
+          "text": "Resource merging"
+        },
+        {
+          "id": "d",
+          "text": "Layout inflation"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Kotlin supports type inference in variable declarations.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-24",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which characters begin a single-line comment in Kotlin?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "//"
+        },
+        {
+          "id": "b",
+          "text": "/*"
+        },
+        {
+          "id": "c",
+          "text": "<!--"
+        },
+        {
+          "id": "d",
+          "text": "#include"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module shows // for a single-line comment.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 7"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-25",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which delimiters surround a multi-line comment in the module example?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "/* and */"
+        },
+        {
+          "id": "b",
+          "text": "// and //"
+        },
+        {
+          "id": "c",
+          "text": "< and >"
+        },
+        {
+          "id": "d",
+          "text": "{ and }"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The multi-line comment example uses /* to start and */ to end.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 7"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-26",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which Kotlin construct can select between conditions and be used as an expression?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "if–else"
+        },
+        {
+          "id": "b",
+          "text": "An XML resource ID"
+        },
+        {
+          "id": "c",
+          "text": "A service manifest"
+        },
+        {
+          "id": "d",
+          "text": "A database cursor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The fundamentals slide includes if–else expressions.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-27",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which Kotlin expression is presented for branching among cases?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "when"
+        },
+        {
+          "id": "b",
+          "text": "package"
+        },
+        {
+          "id": "c",
+          "text": "import"
+        },
+        {
+          "id": "d",
+          "text": "finally"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module lists the when expression as a branching construct.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-28",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which Kotlin loop is shown iterating over a range?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "for"
+        },
+        {
+          "id": "b",
+          "text": "catch"
+        },
+        {
+          "id": "c",
+          "text": "return"
+        },
+        {
+          "id": "d",
+          "text": "class"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The loop slide illustrates for loops using arrays and ranges.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 13"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-29",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "Which conversion scenario is described in the Android Studio section?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Convert a complete Java file to a Kotlin file"
+        },
+        {
+          "id": "b",
+          "text": "Convert an XML layout into a database"
+        },
+        {
+          "id": "c",
+          "text": "Replace an emulator with a broadcast receiver"
+        },
+        {
+          "id": "d",
+          "text": "Convert every string into an activity"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes whole-file conversion and conversion of pasted Java code.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 26"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m3-30",
+      "module": 3,
+      "type": "mcq",
+      "prompt": "What extension does the module identify for the resulting Kotlin source file?",
+      "choices": [
+        {
+          "id": "a",
+          "text": ".kt"
+        },
+        {
+          "id": "b",
+          "text": ".xml"
+        },
+        {
+          "id": "c",
+          "text": ".apk"
+        },
+        {
+          "id": "d",
+          "text": ".sql"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The conversion walkthrough says the extension changes from .java to .kt.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 31"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m3-31",
+      "module": 3,
+      "type": "true_false",
+      "prompt": "Kotlin statements must always end with semicolons.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The fundamentals slide says semicolons are not required at the end of Kotlin statements.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 6"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m3-32",
+      "module": 3,
+      "type": "true_false",
+      "prompt": "A val reference can be reassigned after its initial assignment.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The module distinguishes immutable val references from mutable var references.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-33",
+      "module": 3,
+      "type": "true_false",
+      "prompt": "The module describes Kotlin as compatible with Java.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Java compatibility is listed among Kotlin characteristics.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 3"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-34",
+      "module": 3,
+      "type": "true_false",
+      "prompt": "According to the module, Kotlin is used only for Android mobile apps.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The module also lists web, server-side and data science applications.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m3-35",
+      "module": 3,
+      "type": "true_false",
+      "prompt": "The conversion section says Java and Kotlin code can be mixed within a project.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide explicitly describes mixing Java and Kotlin in a project.",
+      "sources": [
+        "Module 3 - Kotlin.pptx.pdf, page 33"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m4-36",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which file describes application components and how they interact?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AndroidManifest.xml"
+        },
+        {
+          "id": "b",
+          "text": "strings.xml"
+        },
+        {
+          "id": "c",
+          "text": "build.gradle.kts only"
+        },
+        {
+          "id": "d",
+          "text": "README.md"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module identifies AndroidManifest.xml as the application manifest.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m4-37",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which Android component is associated with a screen and user interaction?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Activity"
+        },
+        {
+          "id": "b",
+          "text": "Service"
+        },
+        {
+          "id": "c",
+          "text": "Broadcast receiver"
+        },
+        {
+          "id": "d",
+          "text": "Content provider"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Activities provide UI screens and handle user interaction.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 5"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m4-38",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which component is described as performing long-running work in the background?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Service"
+        },
+        {
+          "id": "b",
+          "text": "Activity"
+        },
+        {
+          "id": "c",
+          "text": "View"
+        },
+        {
+          "id": "d",
+          "text": "Layout"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The service slide gives background music and network retrieval as examples.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 7"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m4-39",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which component responds to broadcast messages from the system or other applications?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Broadcast receiver"
+        },
+        {
+          "id": "b",
+          "text": "Content provider"
+        },
+        {
+          "id": "c",
+          "text": "TextView"
+        },
+        {
+          "id": "d",
+          "text": "Resource directory"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A broadcast receiver responds to broadcast messages.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m4-40",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which component supplies application data to other applications on request?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Content provider"
+        },
+        {
+          "id": "b",
+          "text": "Layout"
+        },
+        {
+          "id": "c",
+          "text": "Activity lifecycle"
+        },
+        {
+          "id": "d",
+          "text": "Toast"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The content provider slide describes supplying data to other applications.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 9"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m4-41",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which additional component represents part of an activity user interface?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Fragment"
+        },
+        {
+          "id": "b",
+          "text": "Intent"
+        },
+        {
+          "id": "c",
+          "text": "Manifest"
+        },
+        {
+          "id": "d",
+          "text": "Resource ID"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The additional components table describes a fragment as a portion of an activity UI.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m4-42",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Where are XML files defining interface layouts stored?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "res/layout/"
+        },
+        {
+          "id": "b",
+          "text": "res/menu/"
+        },
+        {
+          "id": "c",
+          "text": "res/raw/"
+        },
+        {
+          "id": "d",
+          "text": "res/font/"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The resource organization slide places UI layout XML under res/layout/.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 14"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m4-43",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which generated resource class accesses a drawable named logo?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "R.drawable.logo"
+        },
+        {
+          "id": "b",
+          "text": "R.layout.logo"
+        },
+        {
+          "id": "c",
+          "text": "R.string.logo"
+        },
+        {
+          "id": "d",
+          "text": "R.menu.logo"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The resource organization slide associates drawable resources with R.drawable.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 14"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m4-44",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which resource directory can contain strings, integers, and colors as XML elements?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "res/values/"
+        },
+        {
+          "id": "b",
+          "text": "res/raw/"
+        },
+        {
+          "id": "c",
+          "text": "res/layout/"
+        },
+        {
+          "id": "d",
+          "text": "res/font/"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The values directory contains XML files with simple values such as strings and colors.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 16"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m4-45",
+      "module": 4,
+      "type": "mcq",
+      "prompt": "Which method does the slide identify for opening a raw resource?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Resources.openRawResource()"
+        },
+        {
+          "id": "b",
+          "text": "startActivity()"
+        },
+        {
+          "id": "c",
+          "text": "Toast.makeText()"
+        },
+        {
+          "id": "d",
+          "text": "getJSONObject()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The raw-resource slide names Resources.openRawResource() with a resource ID.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 15"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa1-m4-46",
+      "module": 4,
+      "type": "true_false",
+      "prompt": "Android resources include static content such as bitmaps and UI strings.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The resource introduction lists bitmaps, layouts, strings, and animation instructions.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 12"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa1-m4-47",
+      "module": 4,
+      "type": "true_false",
+      "prompt": "An intent is described as a message connecting components.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The additional components table describes intents as messages wiring components together.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m4-48",
+      "module": 4,
+      "type": "true_false",
+      "prompt": "The module describes content providers as limited to data stored in one specific database format.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The slide says data may reside in a file system, database, or another location.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 9"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m4-49",
+      "module": 4,
+      "type": "true_false",
+      "prompt": "The generated R class contains IDs for resources available under res/.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module explains that the generated R class contains IDs for resources in res/.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 18"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa1-m4-50",
+      "module": 4,
+      "type": "true_false",
+      "prompt": "Files in assets/ are assigned the same kind of resource ID as files in res/raw/.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The raw resources slide states that assets are not given resource IDs and are read using AssetManager.",
+      "sources": [
+        "Module 4 - Application Components and Resources.pptx.pdf, page 15"
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,1391 @@
+{
+  "id": "mobprog-sa3-mock-exam",
+  "title": "SA3 Mock Exam",
+  "settings": {
+    "durationMinutes": 60,
+    "shuffleQuestions": true,
+    "shuffleChoices": true
+  },
+  "questions": [
+    {
+      "id": "sa3-m8-01",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "What is the main purpose of a toast?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Brief feedback in a small popup"
+        },
+        {
+          "id": "b",
+          "text": "A persistent database"
+        },
+        {
+          "id": "c",
+          "text": "An activity declaration"
+        },
+        {
+          "id": "d",
+          "text": "A layout container"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A toast provides brief feedback and disappears automatically.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m8-02",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Which method creates a Toast from context, message, and duration?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Toast.makeText()"
+        },
+        {
+          "id": "b",
+          "text": "getExtras()"
+        },
+        {
+          "id": "c",
+          "text": "onStop()"
+        },
+        {
+          "id": "d",
+          "text": "getJSONObject()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "makeText() takes a context, text, and duration.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m8-03",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Which method displays a created Toast?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "show()"
+        },
+        {
+          "id": "b",
+          "text": "query()"
+        },
+        {
+          "id": "c",
+          "text": "notify()"
+        },
+        {
+          "id": "d",
+          "text": "startActivity()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "After creating a Toast, call show() to display it.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m8-04",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Where can users view expanded notification details?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Notification drawer"
+        },
+        {
+          "id": "b",
+          "text": "Resource directory"
+        },
+        {
+          "id": "c",
+          "text": "SQLite schema"
+        },
+        {
+          "id": "d",
+          "text": "Layout editor"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The notification drawer shows details beyond the status-bar icon.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 8"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m8-05",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "A heads-up notification appears where?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "In front of the foreground app"
+        },
+        {
+          "id": "b",
+          "text": "Only in a database"
+        },
+        {
+          "id": "c",
+          "text": "Only inside an XML file"
+        },
+        {
+          "id": "d",
+          "text": "Behind the device screen"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes a heads-up notification as a brief floating window in front of the foreground app.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m8-06",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "What can a notification badge indicate on a supported launcher?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "New notifications for an app"
+        },
+        {
+          "id": "b",
+          "text": "A deleted database"
+        },
+        {
+          "id": "c",
+          "text": "The current Kotlin version"
+        },
+        {
+          "id": "d",
+          "text": "A layout compile error"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The badge or dot indicates new notifications associated with an app.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 16"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m8-07",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Which builder method sets the notification title?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "setContentTitle()"
+        },
+        {
+          "id": "b",
+          "text": "setSmallIcon()"
+        },
+        {
+          "id": "c",
+          "text": "setContentText()"
+        },
+        {
+          "id": "d",
+          "text": "getExtras()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "setContentTitle() sets the title of the notification.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 19"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m8-08",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Which builder method sets the body text?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "setContentText()"
+        },
+        {
+          "id": "b",
+          "text": "setContentTitle()"
+        },
+        {
+          "id": "c",
+          "text": "setSmallIcon()"
+        },
+        {
+          "id": "d",
+          "text": "setGravity()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "setContentText() sets the notification body.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 19"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m8-09",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Which visible content is required in the module example?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A small icon"
+        },
+        {
+          "id": "b",
+          "text": "A large image"
+        },
+        {
+          "id": "c",
+          "text": "A reply action"
+        },
+        {
+          "id": "d",
+          "text": "A sound file"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide identifies a small icon as the required user-visible content.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 19"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m8-10",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Which identifier is passed to NotificationCompat.Builder for Android 8.0 and higher?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A notification channel ID"
+        },
+        {
+          "id": "b",
+          "text": "A SQL column index"
+        },
+        {
+          "id": "c",
+          "text": "An XML root tag"
+        },
+        {
+          "id": "d",
+          "text": "A cursor position"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module states that the builder takes a channel ID for Android 8.0 and higher.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 20"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m8-11",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "Which operation registers a notification channel with the system?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "createNotificationChannel()"
+        },
+        {
+          "id": "b",
+          "text": "openRawResource()"
+        },
+        {
+          "id": "c",
+          "text": "getColumnIndex()"
+        },
+        {
+          "id": "d",
+          "text": "onRestart()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module instructs passing a NotificationChannel to createNotificationChannel().",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 22"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m8-12",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "What object defines a notification tap action in the example?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "PendingIntent"
+        },
+        {
+          "id": "b",
+          "text": "Cursor"
+        },
+        {
+          "id": "c",
+          "text": "ContentValues"
+        },
+        {
+          "id": "d",
+          "text": "TableRow"
+        }
+      ],
+      "answer": "a",
+      "explanation": "A PendingIntent is passed to setContentIntent() for the tap action.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 24"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m8-13",
+      "module": 8,
+      "type": "mcq",
+      "prompt": "What is passed to notify() alongside a built notification?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A notification ID"
+        },
+        {
+          "id": "b",
+          "text": "A ViewGroup root"
+        },
+        {
+          "id": "c",
+          "text": "An SQL projection"
+        },
+        {
+          "id": "d",
+          "text": "A JSON array index"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The notification ID identifies the notification for later updates or removal.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 26"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m8-14",
+      "module": 8,
+      "type": "true_false",
+      "prompt": "The module says notification detail visible on a secure lock screen can be configured.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The lock-screen slide describes setting the amount of detail visible.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 13"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m8-15",
+      "module": 8,
+      "type": "true_false",
+      "prompt": "The activity underneath a toast necessarily becomes noninteractive.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The module says the activity remains visible and interactive.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m8-16",
+      "module": 8,
+      "type": "true_false",
+      "prompt": "A notification can appear outside an app’s normal UI.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The notification slide describes system-controlled notification areas.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m8-17",
+      "module": 8,
+      "type": "true_false",
+      "prompt": "setStyle() can be used for an expandable notification.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide describes adding a style template to allow expanded text.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 21"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m8-18",
+      "module": 8,
+      "type": "true_false",
+      "prompt": "Setting a notification channel importance guarantees a particular alert behavior.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The module says the system and user can change the resulting alert behavior.",
+      "sources": [
+        "Module 8 - Notifications.pptx.pdf, page 23"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m9-01",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "Which database implementation is built into Android according to the module?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "SQLite"
+        },
+        {
+          "id": "b",
+          "text": "PostgreSQL server"
+        },
+        {
+          "id": "c",
+          "text": "Microsoft Access"
+        },
+        {
+          "id": "d",
+          "text": "MongoDB Atlas"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The SQLite introduction describes the built-in Android SQLite implementation.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m9-02",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "What does a database schema describe?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "How the database is organized"
+        },
+        {
+          "id": "b",
+          "text": "Only the app icon"
+        },
+        {
+          "id": "c",
+          "text": "A notification sound"
+        },
+        {
+          "id": "d",
+          "text": "A phone model"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module defines schema as a formal declaration of database organization.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m9-03",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "What does a contract class contain?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Constants defining names such as tables and columns"
+        },
+        {
+          "id": "b",
+          "text": "Only activity animations"
+        },
+        {
+          "id": "c",
+          "text": "A notification drawer"
+        },
+        {
+          "id": "d",
+          "text": "A collection of UI pixels"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The contract class holds shared constants such as table and column names.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m9-04",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "How does the module suggest organizing table definitions in a contract class?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Use an inner class for each table"
+        },
+        {
+          "id": "b",
+          "text": "Create a new Android app per column"
+        },
+        {
+          "id": "c",
+          "text": "Put all values in a Toast"
+        },
+        {
+          "id": "d",
+          "text": "Store definitions in a notification"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The suggested structure uses a table-specific inner class for each table.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m9-05",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "Which class provides APIs to create and manage the SQLite database?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "SQLiteOpenHelper"
+        },
+        {
+          "id": "b",
+          "text": "NotificationCompat.Builder"
+        },
+        {
+          "id": "c",
+          "text": "JSONObject"
+        },
+        {
+          "id": "d",
+          "text": "ViewGroup"
+        }
+      ],
+      "answer": "a",
+      "explanation": "SQLiteOpenHelper provides APIs for database creation and management.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m9-06",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "Which method obtains a writable database from the helper?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "getWritableDatabase()"
+        },
+        {
+          "id": "b",
+          "text": "getExtras()"
+        },
+        {
+          "id": "c",
+          "text": "setContentText()"
+        },
+        {
+          "id": "d",
+          "text": "moveToNext()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The helper exposes getWritableDatabase() and getReadableDatabase().",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m9-07",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "What object is passed to insert() to provide values?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ContentValues"
+        },
+        {
+          "id": "b",
+          "text": "PendingIntent"
+        },
+        {
+          "id": "c",
+          "text": "Toast"
+        },
+        {
+          "id": "d",
+          "text": "TableLayout"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes inserting rows by passing ContentValues to insert().",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 10"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m9-08",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "What does a database query return?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A Cursor"
+        },
+        {
+          "id": "b",
+          "text": "A notification channel"
+        },
+        {
+          "id": "c",
+          "text": "A ViewGroup"
+        },
+        {
+          "id": "d",
+          "text": "A Kotlin source file"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The query results are returned in a Cursor.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 11"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m9-09",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "What does a query projection specify?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The columns to fetch"
+        },
+        {
+          "id": "b",
+          "text": "The notification channel importance"
+        },
+        {
+          "id": "c",
+          "text": "The emulator screen size"
+        },
+        {
+          "id": "d",
+          "text": "The Toast duration"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The projection is the list of columns to retrieve.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 11"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m9-10",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "What is the cursor position before moving to the first result?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "The last row"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module says the cursor initially starts at position -1.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 13"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m9-11",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "Which cursor method moves to the next result row?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "moveToNext()"
+        },
+        {
+          "id": "b",
+          "text": "setContentIntent()"
+        },
+        {
+          "id": "c",
+          "text": "putExtra()"
+        },
+        {
+          "id": "d",
+          "text": "onResume()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "moveToNext() advances the cursor to the next row.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 13"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m9-12",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "What should be called when finished using a Cursor?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "close()"
+        },
+        {
+          "id": "b",
+          "text": "startActivity()"
+        },
+        {
+          "id": "c",
+          "text": "setPriority()"
+        },
+        {
+          "id": "d",
+          "text": "makeText()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Closing the cursor releases its resources.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 14"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m9-13",
+      "module": 9,
+      "type": "mcq",
+      "prompt": "What does SQLite delete() return according to the module?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The number of rows deleted"
+        },
+        {
+          "id": "b",
+          "text": "The notification ID"
+        },
+        {
+          "id": "c",
+          "text": "The activity title"
+        },
+        {
+          "id": "d",
+          "text": "The JSON object name"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module says delete() returns the number of deleted rows.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 15"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m9-14",
+      "module": 9,
+      "type": "true_false",
+      "prompt": "SQLite requires a JDBC connection to access the local Android database.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The module says SQLite does not require a JDBC or ODBC connection.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m9-15",
+      "module": 9,
+      "type": "true_false",
+      "prompt": "The module says app databases are stored in the app’s private folder by default.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The database helper slide describes storage in the app’s private folder.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m9-16",
+      "module": 9,
+      "type": "true_false",
+      "prompt": "The Android SDK includes a sqlite3 shell tool for browsing tables and issuing SQL commands.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module lists sqlite3 as a shell tool for database inspection.",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 17"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m9-17",
+      "module": 9,
+      "type": "true_false",
+      "prompt": "The module names getReadableDatabase() as a way to obtain a database reference.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The helper slide lists getReadableDatabase() and getWritableDatabase().",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m9-18",
+      "module": 9,
+      "type": "true_false",
+      "prompt": "The update() method can modify a subset of database values.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The slide describes combining ContentValues with WHERE criteria for update().",
+      "sources": [
+        "Module 9- SQLite.pptx.pdf, page 16"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-01",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "What does JSON stand for?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JavaScript Object Notation"
+        },
+        {
+          "id": "b",
+          "text": "Java Source Object Network"
+        },
+        {
+          "id": "c",
+          "text": "Joined Structured Operation Name"
+        },
+        {
+          "id": "d",
+          "text": "Java System Output Number"
+        }
+      ],
+      "answer": "a",
+      "explanation": "JSON stands for JavaScript Object Notation.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 3"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m10-02",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which delimiters enclose a JSON object?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Curly braces { }"
+        },
+        {
+          "id": "b",
+          "text": "Square brackets [ ]"
+        },
+        {
+          "id": "c",
+          "text": "Parentheses ( )"
+        },
+        {
+          "id": "d",
+          "text": "Angle brackets < >"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The syntax slide states that curly braces hold objects.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m10-03",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which delimiters enclose a JSON array?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Square brackets [ ]"
+        },
+        {
+          "id": "b",
+          "text": "Curly braces { }"
+        },
+        {
+          "id": "c",
+          "text": "Parentheses ( )"
+        },
+        {
+          "id": "d",
+          "text": "Angle brackets < >"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The syntax slide states that square brackets hold arrays.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m10-04",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "What separates a JSON field name from its value?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A colon"
+        },
+        {
+          "id": "b",
+          "text": "A semicolon"
+        },
+        {
+          "id": "c",
+          "text": "An equals sign"
+        },
+        {
+          "id": "d",
+          "text": "A slash"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module describes a quoted field name followed by a colon and value.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-05",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which Android class represents a JSON object?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSONObject"
+        },
+        {
+          "id": "b",
+          "text": "SQLiteOpenHelper"
+        },
+        {
+          "id": "c",
+          "text": "PendingIntent"
+        },
+        {
+          "id": "d",
+          "text": "TextView"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module identifies JSONObject among classes used to manipulate JSON.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-06",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which class represents a JSON array?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSONArray"
+        },
+        {
+          "id": "b",
+          "text": "ContentValues"
+        },
+        {
+          "id": "c",
+          "text": "Toast"
+        },
+        {
+          "id": "d",
+          "text": "ViewGroup"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module lists JSONArray for JSON arrays.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 8"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-07",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which JSONObject method returns an integer value for a key?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "getInt()"
+        },
+        {
+          "id": "b",
+          "text": "getBoolean()"
+        },
+        {
+          "id": "c",
+          "text": "getDouble()"
+        },
+        {
+          "id": "d",
+          "text": "names()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "getInt(String name) returns the integer associated with the key.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-08",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "Which JSONObject method returns a boolean for a key?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "getBoolean()"
+        },
+        {
+          "id": "b",
+          "text": "getLong()"
+        },
+        {
+          "id": "c",
+          "text": "getInt()"
+        },
+        {
+          "id": "d",
+          "text": "length()"
+        }
+      ],
+      "answer": "a",
+      "explanation": "getBoolean(String name) returns the boolean associated with the key.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-09",
+      "module": 10,
+      "type": "mcq",
+      "prompt": "What does JSONObject.length() return?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The number of name/value mappings"
+        },
+        {
+          "id": "b",
+          "text": "The number of activity screens"
+        },
+        {
+          "id": "c",
+          "text": "The number of bytes in an image"
+        },
+        {
+          "id": "d",
+          "text": "The notification priority"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The module defines length() as the number of name/value mappings.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 12"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "sa3-m10-10",
+      "module": 10,
+      "type": "true_false",
+      "prompt": "JSON data entries are separated by commas in the syntax overview.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The JSON syntax slide states that data is separated by commas.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 4"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "sa3-m10-11",
+      "module": 10,
+      "type": "true_false",
+      "prompt": "A JSON array can contain objects.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The array slide explicitly says an array can contain objects.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 6"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-12",
+      "module": 10,
+      "type": "true_false",
+      "prompt": "A JSON field name is written without quotes in the module syntax.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "The field name is shown in double quotes before the colon.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 5"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-13",
+      "module": 10,
+      "type": "true_false",
+      "prompt": "JSONObject.getDouble() returns the double value associated with a key.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "a",
+      "explanation": "The method table describes getDouble(String name) as returning a double.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 12"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "sa3-m10-14",
+      "module": 10,
+      "type": "true_false",
+      "prompt": "Square brackets enclose JSON objects.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True"
+        },
+        {
+          "id": "b",
+          "text": "False"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Square brackets enclose arrays; curly braces enclose objects.",
+      "sources": [
+        "Module 10 - JSON Parser.pptx.pdf, page 4"
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}
